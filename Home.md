@@ -12,3 +12,7 @@
 | LDP       | [LDP IPv4](RFC_Compliance_Results/LDP_extended_results.pdf "LDP IPv4 Test Results") | |
 
 Testreports are in PDF format
+
+Public Slack is at https://freerangerouting.slack.com if you need an invite please email the alias!
+
+Email alias is at https://lists.nox.tf/listinfo
