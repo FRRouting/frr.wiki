@@ -5,5 +5,25 @@ Please list new RFCs as well.
 - Snapcraft Packaging. FRR includes the snapcraft files for creating Snap packages. For more details on Snap 
   packages, see https://snapcraft.io/
 - Unit test Infrastructure (`make check`) changed to pytest (from previously DejaGNU)
+- Several fixes for OpenBSD (ospfd and ospf6d now work)
+- zebra
+ - MPLS support - static LSPs (IPv4 and IPv6)
+- ldpd daemon ported from OpenBSD
+ - RFC 5036 - LDP Specification
+ - RFC 4447 - Pseudowire Setup and Maintenance Using the Label Distribution Protocol (LDP)
+ - RFC 4762 - Virtual Private LAN Service (VPLS) Using Label Distribution Protocol (LDP) Signaling
+ - RFC 6720 - The Generalized TTL Security Mechanism (GTSM) for the Label Distribution Protocol (LDP)
+ - RFC 7552 - Updates to LDP for IPv6
+- ripd and ripngd
+ - Several minor fixes (16 ANVL tests went from failing to passing)
 
 ## FRR 2.0 -> Current Master
+- ldpd
+ - Support for unnumbered interfaces
+ - RFC 5561 - LDP Capabilities
+ - RFC 5918 - LDP 'Typed Wildcard' Forward Equivalence Class (FEC)
+ - RFC 5919 - Signaling LDP Label Advertisement Completion
+ - RFC 6667 - LDP 'Typed Wildcard' Forwarding Equivalence Class (FEC) for PWid and Generalized PWid FEC Elements
+ - RFC 7473 - Controlling State Advertisements of Non-negotiated LDP Applications
+- ospf6d
+ - RFC 4552 - Authentication/Confidentiality for OSPFv3
