@@ -16,6 +16,10 @@ Please list new RFCs as well.
  - RFC 7552 - Updates to LDP for IPv6
 - ripd and ripngd
  - Several minor fixes (16 ANVL tests went from failing to passing)
+- zebra,bgpd,ripd,ripngd,ospfd,ospf6d
+ - support 32-bit route-tags in the case of zebra,ospf,ospf6d,bgp
+   and 16-bit route-tags in the case of ripd,ripngd.
+
 
 ## FRR 2.0 -> Current Master
 - ldpd
