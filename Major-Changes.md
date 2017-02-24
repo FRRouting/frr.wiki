@@ -30,3 +30,5 @@ Please list new RFCs as well.
  - RFC 7473 - Controlling State Advertisements of Non-negotiated LDP Applications
 - ospf6d
  - RFC 4552 - Authentication/Confidentiality for OSPFv3
+- isis
+ - https://datatracker.ietf.org/doc/draft-ietf-rtgwg-backoff-algo/
