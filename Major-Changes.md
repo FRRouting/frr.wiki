@@ -2,6 +2,7 @@ This is a (incomplete) list of the major changes. Please update this wiki with c
 Please list new RFCs as well.
 
 ## Quagga 1.1 -> FRR 2.0
+- Nexthop Tracking (Zebra and BGP)
 - VRF Lite (Linux VRF device support, Zebra and BGP)
 - Snapcraft Packaging. FRR includes the snapcraft files for creating Snap packages. For more details on Snap 
   packages, see https://snapcraft.io/
