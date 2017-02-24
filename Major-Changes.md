@@ -2,6 +2,14 @@ This is a (incomplete) list of the major changes. Please update this wiki with c
 Please list new RFCs as well.
 
 ## Quagga 1.1 -> FRR 2.0
+- JSON Support
+- BGP
+  - AddPath Support
+  - Remote-AS internal/external Support
+  - BGP Hostname https://tools.ietf.org/id/draft-walton-bgp-hostname-capability-02.html
+  - Update Groups
+- Unnumbered Support (Zebra, BGP and OSPF)
+   https://tools.ietf.org/html/rfc5549
 - Nexthop Tracking (Zebra and BGP)
 - VRF Lite (Linux VRF device support, Zebra and BGP)
 - Snapcraft Packaging. FRR includes the snapcraft files for creating Snap packages. For more details on Snap 
