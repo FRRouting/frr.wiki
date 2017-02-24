@@ -34,3 +34,6 @@ Please list new RFCs as well.
  - RFC 4552 - Authentication/Confidentiality for OSPFv3
 - isis
  - https://datatracker.ietf.org/doc/draft-ietf-rtgwg-backoff-algo/
+- pim
+ - https://tools.ietf.org/html/rfc4611 (MSDP Support)
+ - https://tools.ietf.org/html/rfc4601 (More SM Support)
