@@ -4,6 +4,7 @@ Please list new RFCs as well.
 ## Quagga 1.1 -> FRR 2.0
 - JSON Support
 - BGP
+  - Performance and Scale Fixes
   - AddPath Support
   - Remote-AS internal/external Support
   - BGP Hostname https://tools.ietf.org/id/draft-walton-bgp-hostname-capability-02.html
