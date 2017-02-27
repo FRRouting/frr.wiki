@@ -43,6 +43,11 @@ Please list new RFCs as well.
 ## FRR 2.0 → Current Master
 - **bgpd**
  - [RFC 8092 - Large Communities Attribute](https://tools.ietf.org/html/rfc8092)
+ - [RFC 7432 - Partial support with Ethernet VPN ( http://tools.ietf.org/html/rfc7432)
+ - [EVPN RT-5 - Partial support with EVPN RT-( https://tools.ietf.org/html/draft-ietf-bess-evpn-prefix-advertisement-04)
+ - [IDR Tunnel - Support for VXLAN ext. community ( router mac https://tools.ietf.org/html/draft-ietf-idr-tunnel-encaps-03#section-3.2.1)
+ - misc fixes related to IPv6 VPN feature
+ - support for IPv4/IPv6 VPN Graceful Restart
 - **ldpd**
  - Support for unnumbered interfaces
  - [RFC 5561 - LDP Capabilities](https://tools.ietf.org/html/rfc5561)
