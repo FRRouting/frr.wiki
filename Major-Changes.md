@@ -1,51 +1,64 @@
 This is a (incomplete) list of the major changes. Please update this wiki with changes you did or changes you are aware of and are missing here. Please only list major changes, not internal smaller modifications or bug fixes. The intent of this list is not a full changelog, but rather a small spec sheet of interesting changes.
 Please list new RFCs as well.
 
-## Quagga 1.1 -> FRR 2.0
-- JSON Support
-- BGP
-  - Performance and Scale Fixes
-  - AddPath Support
-  - Remote-AS internal/external Support
-  - BGP Hostname https://tools.ietf.org/id/draft-walton-bgp-hostname-capability-02.html
-  - Update Groups
-- Unnumbered Support (Zebra, BGP and OSPF)
-   https://tools.ietf.org/html/rfc5549
-- Nexthop Tracking (Zebra and BGP)
+## Quagga 1.1 → FRR 2.0
+- **bgpd**
+ - Performance and Scale Fixes
+ - AddPath Support
+ - Remote-AS internal/external Support
+ - [BGP Hostname support](https://tools.ietf.org/id/draft-walton-bgp-hostname-capability-02.html)
+ - Update Groups
+ - [RFC 5549 - Unnumbered support](https://tools.ietf.org/html/rfc5549)
+ - Nexthop Tracking
+ - Support for 32-bit route-tags
+- **zebra**
+ - MPLS support - static LSPs (IPv4 and IPv6)
+ - Support for 32-bit route-tags
+ - [RFC 5549 - Unnumbered support](https://tools.ietf.org/html/rfc5549)
+ - Nexthop Tracking
+- **ospfd**
+ - OpenBSD support restored
+ - Support for 32-bit route-tags
+ - [RFC 5549 - Unnumbered support](https://tools.ietf.org/html/rfc5549)
+- **ospf6d**
+ - OpenBSD support restored
+ - Support for 32-bit route-tags
+- **ldpd**
+ - Daemon ported from OpenBSD
+ - [RFC 5036 - LDP Specification](https://tools.ietf.org/html/rfc5036)
+ - [RFC 4447 - Pseudowire Setup and Maintenance Using the Label Distribution Protocol (LDP)](https://tools.ietf.org/html/rfc4447)
+ - [RFC 4762 - Virtual Private LAN Service (VPLS) Using Label Distribution Protocol (LDP) Signaling](https://tools.ietf.org/html/rfc4762)
+ - [RFC 6720 - The Generalized TTL Security Mechanism (GTSM) for the Label Distribution Protocol (LDP)](https://tools.ietf.org/html/rfc6720)
+ - [RFC 7552 - Updates to LDP for IPv6](https://tools.ietf.org/html/rfc7552)
+- **ripd**, **ripngd**
+ - Several minor fixes (16 ANVL tests went from failing to passing)
+ - Support for 16-bit route-tags
 - VRF Lite (Linux VRF device support, Zebra and BGP)
 - Snapcraft Packaging. FRR includes the snapcraft files for creating Snap packages. For more details on Snap 
   packages, see https://snapcraft.io/
 - Unit test Infrastructure (`make check`) changed to pytest (from previously DejaGNU)
-- Several fixes for OpenBSD (ospfd and ospf6d now work)
-- zebra
- - MPLS support - static LSPs (IPv4 and IPv6)
-- ldpd daemon ported from OpenBSD
- - RFC 5036 - LDP Specification
- - RFC 4447 - Pseudowire Setup and Maintenance Using the Label Distribution Protocol (LDP)
- - RFC 4762 - Virtual Private LAN Service (VPLS) Using Label Distribution Protocol (LDP) Signaling
- - RFC 6720 - The Generalized TTL Security Mechanism (GTSM) for the Label Distribution Protocol (LDP)
- - RFC 7552 - Updates to LDP for IPv6
-- ripd and ripngd
- - Several minor fixes (16 ANVL tests went from failing to passing)
-- zebra,bgpd,ripd,ripngd,ospfd,ospf6d
- - support 32-bit route-tags in the case of zebra,ospf,ospf6d,bgp and 16-bit route-tags in the case of ripd,ripngd
+- JSON Support
 
 
-## FRR 2.0 -> Current Master
-- bgp
- - https://tools.ietf.org/html/rfc8092 (Large Community Support)
-- ldp
+## FRR 2.0 → Current Master
+- **bgpd**
+ - [RFC 8092 - Large Communities Attribute](https://tools.ietf.org/html/rfc8092)
+- **ldpd**
  - Support for unnumbered interfaces
- - RFC 5561 - LDP Capabilities
- - RFC 5918 - LDP 'Typed Wildcard' Forward Equivalence Class (FEC)
- - RFC 5919 - Signaling LDP Label Advertisement Completion
- - RFC 6667 - LDP 'Typed Wildcard' Forwarding Equivalence Class (FEC) for PWid and Generalized PWid FEC Elements
- - RFC 7473 - Controlling State Advertisements of Non-negotiated LDP Applications
-- ospf v3
- - RFC 4552 - Authentication/Confidentiality for OSPFv3
-- isis
- - https://datatracker.ietf.org/doc/draft-ietf-rtgwg-backoff-algo/
-- pim
+ - [RFC 5561 - LDP Capabilities](https://tools.ietf.org/html/rfc5561)
+ - [RFC 5918 - LDP 'Typed Wildcard' Forward Equivalence Class (FEC)](https://tools.ietf.org/html/rfc5918)
+ - [RFC 5919 - Signaling LDP Label Advertisement Completion](https://tools.ietf.org/html/rfc5919)
+ - [RFC 6667 - LDP 'Typed Wildcard' Forwarding Equivalence Class (FEC) for PWid and Generalized PWid FEC Elements](https://tools.ietf.org/html/rfc6667)
+ - [RFC 7473 - Controlling State Advertisements of Non-negotiated LDP Applications](https://tools.ietf.org/html/rfc7473)
+- **ospfd**
+ - [RFC 4552 - Authentication/Confidentiality for OSPFv3](https://tools.ietf.org/html/rfc4552)
+- **isisd**
+ - [SPF Backoff](https://datatracker.ietf.org/doc/draft-ietf-rtgwg-backoff-algo/)
+- **pimd**
  - Support for unnumbered interfaces
- - https://tools.ietf.org/html/rfc4611 (MSDP Support)
- - https://tools.ietf.org/html/rfc4601 (More SM Support)
+ - [RFC 4611 - Multicast Source Discovery Protocol (MSDP) Deployment Scenarios](https://tools.ietf.org/html/rfc4611)
+ - [RFC 4601 - Protocol Independent Multicast - Sparse Mode](https://tools.ietf.org/html/rfc4601)
+- **CLI**
+ - Parser rewritten in Bison
+ - Lexer rewritten in Flex
+ - Definition grammar overhauled
