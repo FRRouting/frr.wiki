@@ -34,6 +34,7 @@ Please list new RFCs as well.
  - Several minor fixes (16 ANVL tests went from failing to passing)
  - Support for 16-bit route-tags
 - VRF Lite (Linux VRF device support, Zebra and BGP)
+  [Instructions](https://www.kernel.org/doc/Documentation/networking/vrf.txt)
 - Snapcraft Packaging. FRR includes the snapcraft files for creating Snap packages. For more details on Snap 
   packages, see https://snapcraft.io/
 - Unit test Infrastructure (`make check`) changed to pytest (from previously DejaGNU)
