@@ -43,6 +43,7 @@ Please list new RFCs as well.
 
 ## FRR 2.0 → Current Master
 - **bgpd**
+ - [BGP Shutdown Message](https://tools.ietf.org/html/draft-ietf-idr-shutdown-06)
  - [RFC 8092 - Large Communities Attribute](https://tools.ietf.org/html/rfc8092)
  - [RFC 7432 - Partial support with Ethernet VPN ( http://tools.ietf.org/html/rfc7432)
  - [EVPN RT-5 - Partial support with EVPN RT-( https://tools.ietf.org/html/draft-ietf-bess-evpn-prefix-advertisement-04)
