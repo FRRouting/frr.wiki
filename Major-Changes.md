@@ -65,6 +65,12 @@ Please list new RFCs as well.
  - Support for unnumbered interfaces
  - [RFC 4611 - Multicast Source Discovery Protocol (MSDP) Deployment Scenarios](https://tools.ietf.org/html/rfc4611)
  - [RFC 4601 - Protocol Independent Multicast - Sparse Mode](https://tools.ietf.org/html/rfc4601)
+- **nhrpd**
+ - new daemon
+ - [RFC 2332 - NBMA Next Hop Resolution Protocol (NHRP)](https://tools.ietf.org/html/rfc2332)
+ - only works on Linux, for NBMA-GRE tunnels. No ATM support. Not supported on BSD systems.
+- **watchfrr**
+ - `-m` and `-M` options have been changed to long options
 - **CLI**
  - Parser rewritten in Bison
  - Lexer rewritten in Flex
