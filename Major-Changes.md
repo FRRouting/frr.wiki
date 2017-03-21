@@ -75,3 +75,5 @@ Please list new RFCs as well.
  - Parser rewritten in Bison
  - Lexer rewritten in Flex
  - Definition grammar overhauled
+- **Label Manager**
+ - New Label Manager to share MPLS Label Space between different daemons.
