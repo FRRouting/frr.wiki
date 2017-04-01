@@ -13,6 +13,6 @@
 
 Testreports are in PDF format
 
-Public Slack is at https://freerangerouting.slack.com if you need an invite please email the alias!
+Public Slack is at https://frrouting.slack.com if you need an invite please email the alias!
 
 Email alias is at https://lists.nox.tf/listinfo/frr
