@@ -1,4 +1,4 @@
-# Welcome to the FreeRangeRouting wiki!
+# Welcome to the FRRouting wiki!
 
 ## RFC Compliance Test Results for latest code
 
