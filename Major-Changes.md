@@ -2,43 +2,7 @@ This is a (incomplete) list of the major changes. Please update this wiki with c
 Please list new RFCs as well.
 
 ## Quagga 1.1 → FRR 2.0
-- **bgpd**
-    - Performance and Scale Fixes
-    - AddPath Support
-    - Remote-AS internal/external Support
-    - [BGP Hostname support](https://tools.ietf.org/id/draft-walton-bgp-hostname-capability-02.html)
-    - Update Groups
-    - [RFC 5549 - Unnumbered support](https://tools.ietf.org/html/rfc5549)
-    - Nexthop Tracking
-    - Support for 32-bit route-tags
-- **zebra**
-    - MPLS support - static LSPs (IPv4 and IPv6)
-    - Support for 32-bit route-tags
-    - [RFC 5549 - Unnumbered support](https://tools.ietf.org/html/rfc5549)
-    - Nexthop Tracking
-- **ospfd**
-    - OpenBSD support restored
-    - Support for 32-bit route-tags
-    - [RFC 5549 - Unnumbered support](https://tools.ietf.org/html/rfc5549)
-- **ospf6d**
-    - OpenBSD support restored
-    - Support for 32-bit route-tags
-- **ldpd**
-    - Daemon ported from OpenBSD
-    - [RFC 5036 - LDP Specification](https://tools.ietf.org/html/rfc5036)
-    - [RFC 4447 - Pseudowire Setup and Maintenance Using the Label Distribution Protocol (LDP)](https://tools.ietf.org/html/rfc4447)
-    - [RFC 4762 - Virtual Private LAN Service (VPLS) Using Label Distribution Protocol (LDP) Signaling](https://tools.ietf.org/html/rfc4762)
-    - [RFC 6720 - The Generalized TTL Security Mechanism (GTSM) for the Label Distribution Protocol (LDP)](https://tools.ietf.org/html/rfc6720)
-    - [RFC 7552 - Updates to LDP for IPv6](https://tools.ietf.org/html/rfc7552)
-- **ripd**, **ripngd**
-    - Several minor fixes (16 ANVL tests went from failing to passing)
-    - Support for 16-bit route-tags
-- VRF Lite (Linux VRF device support, Zebra and BGP)
-  [Instructions](https://www.kernel.org/doc/Documentation/networking/vrf.txt)
-- Snapcraft Packaging. FRR includes the snapcraft files for creating Snap packages. For more details on Snap 
-  packages, see https://snapcraft.io/
-- Unit test Infrastructure (`make check`) changed to pytest (from previously DejaGNU)
-- JSON Support
+https://github.com/FRRouting/frr/wiki/Quagga-1.1-%E2%86%92-FRR-2.0
 
 
 ## FRR 2.0 → FRR 3.0
