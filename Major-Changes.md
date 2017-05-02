@@ -11,3 +11,4 @@ https://github.com/FRRouting/frr/wiki/FRR-2.0-%E2%86%92-FRR-3.0
 
 ## FRR 3.0 → current master
 ISIS-MT - https://tools.ietf.org/html/rfc5120
+BGP - v4 labeled unicast as per draft https://datatracker.ietf.org/doc/draft-ietf-idr-bgp-prefix-sid/
