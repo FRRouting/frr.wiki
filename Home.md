@@ -11,8 +11,8 @@
 | BGP 4-byte AS | [BGP IPv4 4-byte AS](RFC_Compliance_Results/BGP-AS4_extended_results.pdf "BGP IPv4 4-byte AS Test Results") | [BGP IPv6 4-byte AS](RFC_Compliance_Results/BGPPLUS-AS4_extended_results.pdf "BGP IPv6 4-byte AS Test Results") |
 | LDP       | [LDP IPv4](RFC_Compliance_Results/LDP_extended_results.pdf "LDP IPv4 Test Results") | |
 
-Testreports are in PDF format
+Test reports are in PDF format.
 
 Public Slack is at https://frrouting.slack.com if you need an invite please email the alias!
 
-Email alias is at https://lists.nox.tf/listinfo/frr
+Email alias is at https://lists.frrouting.org
