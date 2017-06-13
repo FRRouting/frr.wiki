@@ -14,3 +14,4 @@ https://github.com/FRRouting/frr/wiki/FRR-2.0-%E2%86%92-FRR-3.0
    - BGP - v4 labeled unicast as per RFC 3107( https://datatracker.ietf.org/doc/draft-rosen-idr-rfc3107bis/ )  with partial implementation of https://datatracker.ietf.org/doc/draft-ietf-idr-bgp-prefix-sid/
    - EIGRP - https://tools.ietf.org/html/rfc7868
    - FRR - Tab completion for interface names, prefix-lists, route-maps and BGP peer names
+   - BABEL - https://tools.ietf.org/html/rfc6126
