@@ -36,7 +36,8 @@ Internal
     - Definition grammar overhauled
 - **Label Manager**
     - New Label Manager to share MPLS Label Space between different daemons.
-- **Codebase reformatted to Linux kernel style**
+- **Style**
+    - Codebase has been reformatted to match kernel style
 
 Miscellaneous
 --------------
