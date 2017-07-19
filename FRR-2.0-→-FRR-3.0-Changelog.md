@@ -1,3 +1,5 @@
+Features
+---------
 - **bgpd**
     - [BGP Shutdown Message](https://tools.ietf.org/html/draft-ietf-idr-shutdown-06)
     - [RFC 8092 - Large Communities Attribute](https://tools.ietf.org/html/rfc8092)
@@ -25,11 +27,18 @@
     - new daemon
     - [RFC 2332 - NBMA Next Hop Resolution Protocol (NHRP)](https://tools.ietf.org/html/rfc2332)
     - only works on Linux, for NBMA-GRE tunnels. No ATM support. Not supported on BSD systems.
-- **watchfrr**
-    - `-m` and `-M` options have been changed to long options
+
+Internal
+---------
 - **CLI**
     - Parser rewritten in Bison
     - Lexer rewritten in Flex
     - Definition grammar overhauled
 - **Label Manager**
     - New Label Manager to share MPLS Label Space between different daemons.
+- **Codebase reformatted to Linux kernel style**
+
+Miscellaneous
+--------------
+- **watchfrr**
+    - `-m` and `-M` options have been changed to long options
