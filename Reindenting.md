@@ -34,8 +34,8 @@ You should rebase, if:
 1. (fix any code conflicts this may entail)
 2. use the `git-reindent-branch.py` script:
    ```
-   git show master:git-reindent-branch.py > /tmp/git-reindent-branch.py
-   python /tmp/git-reindent-branch.py mybranch
+   git show master:git-reindent-branch.py > git-reindent-branch.py
+   python git-reindent-branch.py <mybranch>
    ```
 3. if the script successfully completes, you now have a branch named `reindented-branch` in your working directory. This branch should contains all of your commits, identical for all purposes except that all of the code should be properly indented.  Check that its history and diff looks correct, and/or rename your current branch and leave it as backup.
 4. Replace your branch with `reindented-branch`, force-push it to any repositories neccessary.
