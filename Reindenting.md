@@ -3,7 +3,7 @@ FRR's master branch has been reindented to Linux kernel CodingStyle on Monday, J
 ---
 # install clang 4.0
 
-You need clang 4.0 to automatically reindent your source code.  You can hopefully find it in your distribution's packages.  If it's not easily possible to install clang 4.0, it may be advisable to ask for help from someone on the FRR slack.
+You need `clang 4.0` to automatically reindent your source code.  You can hopefully find it in your distribution's packages.  If it's not easily possible to install `clang 4.0`, you can download a prebuilt binary package for most distributions [here](http://releases.llvm.org/download.html).
 
 ---
 # determine whether to rebase or merge
