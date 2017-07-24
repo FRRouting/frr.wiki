@@ -35,12 +35,25 @@ You should rebase, if:
 2. use the `git-reindent-branch.py` script:
    ```
    git show master:git-reindent-branch.py > git-reindent-branch.py
-   python git-reindent-branch.py <mybranch>
+   python git-reindent-branch.py mybranch
    ```
-3. if the script successfully completes, you now have a branch named `reindented-branch` in your working directory. This branch should contains all of your commits, identical for all purposes except that all of the code should be properly indented.  Check that its history and diff looks correct, and/or rename your current branch and leave it as backup.
-4. Replace your branch with `reindented-branch`, force-push it to any repositories neccessary.
-
-The output branch will be based on the `reindent-master-after` tag, not the most recent master.  You may want to rebase it to master with normal `git rebase`.
+3. if the script successfully completes, you now have a branch named `reindented-branch` in your working directory. This branch should contains all of your commits, identical for all purposes except that all of the code should be properly indented.  Please check that its history and diff looks correct.
+4. Make a backup of your previous branch, then replace your branch with `reindented-branch` and delete the latter:
+   ```
+   git branch backup/mybranch HEAD
+   git reset --hard reindented-branch
+   git branch -D reindented-branch
+   ```
+   **NOTE: `git reset` will overwrite your current HEAD with the reindented output here.  Don't switch to another branch in the middle.**
+5. Rebase your branch again to bring it up to date with master:
+   ```
+   git rebase master
+   ```
+1. (fix any code conflicts this may entail)
+6. Force-Push your branch to any repositories that have a copy of it:
+   ```
+   git push -f somerepo mybranch
+   ```
 
 ---
 # reindent by merge
@@ -59,7 +72,9 @@ The output branch will be based on the `reindent-master-after` tag, not the most
    ```
    git merge --strategy=ours reindent-master-after
    ```
-   NOTE: this does not actually do any change to your source code.
+   This does not actually do any change to your source code;  it creates an "empty" merge commit that doesn't actually merge anything.
+
+   **NOTE: do NOT replace reindent-master-after with master.  It is essential to merge exactly this tag/commit.**
 3. reindent your source code:
    ```
    python indent.py `git ls-files | pcregrep '\.[ch]$' | pcregrep -v '^(ldpd|babeld|nhrpd)/'`
@@ -70,4 +85,9 @@ The output branch will be based on the `reindent-master-after` tag, not the most
    git commit --amend
    ```
    (This really should be amended and not left as a separate commit because the latter would interfere with the next merge of/into master.)
-5. Push the branch out.
+5. merge current master to bring the branch up to date:
+   ```
+   git merge master
+   ```
+1. (fix any code conflicts this may entail)
+6. Push the branch out.
