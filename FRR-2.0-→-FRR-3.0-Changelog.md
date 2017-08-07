@@ -50,12 +50,10 @@ Internal
 
 CLI
 ----
-_Deprecated:_
 
-| CLI                                | Use Instead                   |
+| Deprecated                         | Use Instead                   |
 |------------------------------------|-------------------------------|
 | `[no] timers lsa arrival (0-1000)` | `[no] timers lsa min-arrival` |
-|                                    |                               |
 
 Known Bugs
 ----------
