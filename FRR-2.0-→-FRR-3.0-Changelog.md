@@ -27,6 +27,8 @@ Protocols & Features
     - Added daemon
     - [RFC 2332 - NBMA Next Hop Resolution Protocol (NHRP)](https://tools.ietf.org/html/rfc2332)
     - Only works on Linux, for NBMA-GRE tunnels. No ATM support. Not supported on BSD systems.
+- **zebra**
+    - Added a pseudowire manager
 
 Bugfixes
 ---------
