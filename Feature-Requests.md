@@ -3,3 +3,5 @@
 * OSPFv3 Address Families(#303)
 * Show [ipv4|ipv6] interface brief command implemented (#325)
 * LISP Support (#364)
+* Exponential Backoff for IS-IS LSP generation and SPF run
+* Exponential Backoff for OSPF LSA generation and SPF run
