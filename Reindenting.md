@@ -35,6 +35,8 @@ You should rebase, if:
 2. use the `git-reindent-branch.py` script:
    ```
    git show master:git-reindent-branch.py > git-reindent-branch.py
+   git show master:indent.py > indent.py
+   git show master:.clang-format > .clang-format
    python git-reindent-branch.py mybranch
    ```
 3. if the script successfully completes, you now have a branch named `reindented-branch` in your working directory. This branch should contains all of your commits, identical for all purposes except that all of the code should be properly indented.  Please check that its history and diff looks correct.
@@ -77,6 +79,8 @@ You should rebase, if:
    **NOTE: do NOT replace reindent-master-after with master.  It is essential to merge exactly this tag/commit.**
 3. reindent your source code:
    ```
+   git show master:indent.py > indent.py
+   git show master:.clang-format > .clang-format
    python indent.py `git ls-files | pcregrep '\.[ch]$' | pcregrep -v '^(ldpd|babeld|nhrpd)/'`
    ```
 4. add the reindentation changes and amend them into the merge:
