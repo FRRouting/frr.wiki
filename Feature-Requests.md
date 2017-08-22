@@ -6,3 +6,4 @@
 * Exponential Backoff for IS-IS LSP generation and SPF run
 * Exponential Backoff for OSPF LSA generation and SPF run
 * RSVP-TE support (#504)
+* VPLS on OpenVSwitch (#519)
