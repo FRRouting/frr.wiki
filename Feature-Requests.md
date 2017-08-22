@@ -5,4 +5,4 @@
 * LISP Support (#364)
 * Exponential Backoff for IS-IS LSP generation and SPF run
 * Exponential Backoff for OSPF LSA generation and SPF run
-* RSVP support (#504)
+* RSVP-TE support (#504)
