@@ -7,3 +7,4 @@
 * Exponential Backoff for OSPF LSA generation and SPF run
 * RSVP-TE support (#504)
 * VPLS on OpenVSwitch (#519)
+* BFD support (possibly from PTMd) (#484)
