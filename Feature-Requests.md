@@ -8,3 +8,4 @@
 * RSVP-TE support (#504)
 * VPLS on OpenVSwitch (#519)
 * BFD support (possibly from PTMd) (#484)
+* Zebra control of everything (#1068)
