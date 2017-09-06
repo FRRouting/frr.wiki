@@ -15,8 +15,6 @@ Protocols & Features
     - [RFC 5919 - Signaling LDP Label Advertisement Completion](https://tools.ietf.org/html/rfc5919)
     - [RFC 6667 - LDP 'Typed Wildcard' Forwarding Equivalence Class (FEC) for PWid and Generalized PWid FEC Elements](https://tools.ietf.org/html/rfc6667)
     - [RFC 7473 - Controlling State Advertisements of Non-negotiated LDP Applications](https://tools.ietf.org/html/rfc7473)
-- **ospfd**
-    - [RFC 4552 - Authentication/Confidentiality for OSPFv3](https://tools.ietf.org/html/rfc4552)
 - **isisd**
     - [Draft - SPF Backoff](https://datatracker.ietf.org/doc/draft-ietf-rtgwg-backoff-algo/)
 - **pimd**
