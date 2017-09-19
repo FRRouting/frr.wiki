@@ -10,3 +10,5 @@
 * BFD support (possibly from PTMd) (#484)
 * Zebra control of everything (#1068)
 * BGP flowspec (#1203)
+* Full support for BGP MPLS VPNs(#1199)
+  * Both for static labels and LDP learned labels
