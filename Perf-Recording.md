@@ -6,3 +6,4 @@ Basic steps to get Perf Reports
 1) Slightly more advanced usage:
 `perf record -F 99 -g --call-graph=dwarf -- /usr/lib/frr/bgpd -A 127.0.0.1`
 then run `vtysh -b`, and wait for whatever event.  Kill -9 bgpd after you'd like to stop recording
+1) run perf with -K to hide kernel symbols so we can focus on bgpd, ospfd, or zebra daemon.
