@@ -1,4 +1,4 @@
-Basic steps to get Perf Reports
+## Basic steps to get Perf Reports
 
 1) Install Perf (make sure perf version matches kernel version)
 1) Install debug symbols for frr (for RHEL, frr-debuginfo)
@@ -12,3 +12,21 @@ Some related interesting tools/techniques can be found at:
 http://gernotklingler.com/blog/gprof-valgrind-gperftools-evaluation-tools-application-level-cpu-profiling-linux/
 and
 http://www.thegeekstuff.com/2012/08/gprof-tutorial
+
+## Flamegraphs
+
+A good way to analyze (and share the data) is to convert the perf output to a Flamegraph.
+See https://github.com/brendangregg/FlameGraph for details on flamegraph.
+
+### Basic usage:
+1. Do a `perf record` as outlined above (don't forget the `-g`)
+2. Convert the perf data and create graph:
+    1. perf script > out.perf
+    2. ./stackcollapse-perf.pl out.perf > out.folded
+    3. ./flamegraph.pl out.folded > bgpd.svg
+
+### Looking at flamegraph:
+The svg file is a standalone file and can be best inspected with a webbrowser which
+supports svg (and the encoded scripts within the svg). Please note, that hovering the
+mouse over a block shows the full name (if only partially readable) and clicking on
+a block zooms into the specific function.
