@@ -12,4 +12,4 @@
 * BGP flowspec (#1203)
 * Full support for BGP MPLS VPNs(#1199)
   * Both for static labels and LDP learned labels
-* Add RFC 6106 support for IPv6 RA code (RDNSS support)
+* Add RFC 6106 support for IPv6 RA code (RDNSS support) (#1321)
