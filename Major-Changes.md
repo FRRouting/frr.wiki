@@ -24,3 +24,4 @@ https://github.com/FRRouting/frr/wiki/FRR-2.0-%E2%86%92-FRR-3.0-Changelog
    - FRR - Tab completion for interface names, prefix-lists, route-maps and BGP peer names
    - BABEL - https://tools.ietf.org/html/rfc6126
    - PIM VRF - Added the ability to work with VRF's to PIM
+   - OSPFv2 VRF - Added the ability to work with VRF's to OSPFv2
