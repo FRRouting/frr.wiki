@@ -20,7 +20,7 @@ More information about VPP and FRRouting can be found in [2] and [3].
 
 This tutorial explains how to integrate the two projects together. In other words, how to build a router using FRR for the control plane and VPP for the data-plane. For this to work, we're going to use VPP's router plugin [4], which acts as a glue between VPP and any Linux-based routing stack. This plugin implements logic to punt control packets to the Linux network stack so routing daemons can work. Also, it implements a netlink-based mechanism that continually synchronizes the Linux's kernel routing table into VPP's FIB (the fast-path).
 
-Unfortunately the VPP's router plugin is not being actively maintained and is not part of the official VPP repository, being maintained separately in the VPP Sandbox (VPPsb) [5]. Its latest versions are broken since a few changes were made in the VPP API, so we're going to use older versions of VPP/VPPsb where things are known to work.
+Unfortunately the VPP's router plugin is not being actively maintained and is not part of the official VPP repository, being maintained separately in the VPP Sandbox (VPPsb) [5]. Its latest versions are broken since a few changes were made in the VPP API, so we're going to use older versions of VPP/VPPsb where things are known to work.  However, patches for VPP 17.01 & 17.04 are detailed in [8].
 
 <a name="setup"/>
 
@@ -458,3 +458,4 @@ In this topology we used OSPF but we could have used other routing protocols lik
 * [5] https://wiki.fd.io/view/VPP_Sandbox
 * [6] https://wiki.fd.io/view/VPP/How_To_Use_The_API_Trace_Tools
 * [7] https://wiki.fd.io/view/VPP/Tutorial_Routing_and_Switching
+* [8] https://lists.fd.io/pipermail/vpp-dev/2017-July/005828.html
