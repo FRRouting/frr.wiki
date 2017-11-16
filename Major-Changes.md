@@ -11,6 +11,7 @@ https://github.com/FRRouting/frr/wiki/FRR-2.0-%E2%86%92-FRR-3.0-Changelog
 
 ## FRR 3.0 → current master
    - ISIS-MT - https://tools.ietf.org/html/rfc5120
+   - BGP - RPKI (RFC 6810)
    - BGP - v4 labeled unicast as per RFC 3107( https://datatracker.ietf.org/doc/draft-rosen-idr-rfc3107bis/ )  with partial implementation of https://datatracker.ietf.org/doc/draft-ietf-idr-bgp-prefix-sid/
    - BGP/Zebra - Type 2 and Type 3 EVPN routes
        * RFC 6514 - BGP Encodings and Procedures for Multicast in MPLS/BGP IP VPN's
