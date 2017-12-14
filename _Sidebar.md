@@ -5,7 +5,7 @@
 - [[Perf Recording]]
 - [[Alternate forwarding planes: VPP]]
 - [[Where Do I create a Pull Request against?]]
-- [[Distro & Packaging README FAQ]]
+- [[Distro and Packaging README FAQ]]
 - [[Major Changes]]
 - [[Quagga 11 → FRR 20]]
 - [[FRRouting 30 Release Notes]]
