@@ -15,3 +15,4 @@
 * Add RFC 6106 support for IPv6 RA code (RDNSS support) (#1321)
 * Add BGP Monitoring Protocol (#1435)
 * OSPF Summary command addition (#1395)
+* BGP-SEC (#1637)
