@@ -1,4 +1,4 @@
-OpenBSD 6
+OpenBSD 6-CURRENT
 =========================================
 
 Install required packages
