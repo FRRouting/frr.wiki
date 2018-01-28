@@ -102,6 +102,7 @@ Enable IP & IPv6 forwarding
 Add the following lines to the end of ``/etc/sysctl.conf``:
 
 ::
+
     net.inet.ip.forwarding=1        # 1=Permit forwarding of IPv4 packets
     net.inet.ip.mforwarding=1       # 1=Permit forwarding of IPv4 multicast packets
     net.inet6.ip6.forwarding=1      # 1=Permit forwarding of IPv6 packets 
