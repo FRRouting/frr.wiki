@@ -9,6 +9,6 @@ https://github.com/FRRouting/frr/wiki/Quagga-1.1-%E2%86%92-FRR-2.0
 https://github.com/FRRouting/frr/wiki/FRR-2.0-%E2%86%92-FRR-3.0-Changelog
 
 ## FRR 3.0 → FRR 4.0
-https://github.com/FRRouting/frr/wiki/Frr-3.0----4.0
+https://github.com/FRRouting/frr/wiki/Frr-3.0-%E2%86%92-4.0
 
 ## FRR 4.0 → current master
