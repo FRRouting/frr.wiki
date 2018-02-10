@@ -9,6 +9,7 @@
 - [[Major Changes]]
 - [[Quagga 1.1 → FRR 2.0]]
 - [[FRR 2.0 → FRR 3.0 Changelog]]
+- [[Frr 3.0 → 4.0]]
 - [[FRRouting 3.0 Release Notes]]
 - [[Developer]]
     - [[memtypes]]
