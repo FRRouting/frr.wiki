@@ -4,7 +4,7 @@ See [Address Sanitizer Homepage](https://github.com/google/sanitizers/wiki/Addre
 ## Building FRR with Address Sanitizer
 This is tested with GCC on Ubuntu 16.04, but should work on most other distributions. Make sure to have a recent GCC version to get the latest features for Address Sanitizer
 
-1. ./bootstrap.sh
+1. `./bootstrap.sh`
    (as normal)
 
 2. Define some extra flags for build
@@ -18,9 +18,13 @@ This is tested with GCC on Ubuntu 16.04, but should work on most other distribut
 
         ./configure --enable-shared=no <and your other options>
 
-4. Make and make install as usual
+4. _(Newer FRR with clippy - if `lib/clippy.c` exists)_: Build clippy without Address Sanitizer:
 
-5. (Optional) To verify the address sanitizer build, check the binaries with `ldd` and look for `libasan.so`
+        make -C lib CFLAGS="-g -O2" LDFLAGS="-g" clippy
+
+5. `make` and `make install` as usual
+
+6. (Optional) To verify the address sanitizer build, check the binaries with `ldd` and look for `libasan.so`
 
 ## Running with Address Sanitizer
 
