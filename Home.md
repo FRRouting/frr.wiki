@@ -16,3 +16,7 @@ Test reports are in PDF format.
 Public Slack is at https://frrouting.slack.com if you need an invite please email the dev alias!
 
 Email alias lists are at https://lists.frrouting.org/listinfo
+
+Weekly Meeting Minutes are here:
+
+https://docs.google.com/document/d/18pcFd7_ByVPd_1lzKb3HY6oVL3e--qqltAR9GM6NsG0/edit?usp=sharing
