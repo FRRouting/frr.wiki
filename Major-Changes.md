@@ -14,3 +14,4 @@ https://github.com/FRRouting/frr/wiki/Frr-3.0-%E2%86%92-4.0
 ## FRR 4.0 → current master
 * PIM: Add a Multicast Trace Command [draft-ietf-idmr-traceroute-ipm-05](https://tools.ietf.org/html/draft-ietf-idmr-traceroute-ipm-05)
 * IS-IS: Implement Three-Way Handshake as per [RFC5303](https://tools.ietf.org/html/rfc5303)
+* BGPD: Implement VPN-VRF route leaking per [RFC4364](https://tools.ietf.org/html/rfc4364). Please see the `BGP VRFs` section in the BGP section of the online manual.
