@@ -23,6 +23,7 @@ Add packages:
       readline-devel texinfo net-snmp-devel groff pkgconfig \
       json-c-devel pam-devel bison flex pytest c-ares-devel \
       perl-XML-LibXML python-devel systemd-devel
+   sudo pip install sphinx
 
 Get FRR, compile it and install it (from Git)
 ---------------------------------------------
