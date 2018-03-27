@@ -17,3 +17,4 @@
 * OSPF Summary command addition (#1395)
 * BGP-SEC (#1637)
 * OSPFv3: Supporting Authentication Trailer (RFC7166) (#1906)
+* IS-IS: Support L1/L2 redistribution (RFC1195 Sec 3.2) (#1965)
