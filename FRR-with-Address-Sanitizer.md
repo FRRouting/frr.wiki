@@ -1,7 +1,11 @@
 Address Sanitizer is another tool similar to Valgrind to find memory corruption, leaks, buffer overflows etc.
 See [Address Sanitizer Homepage](https://github.com/google/sanitizers/wiki/AddressSanitizer) for more details
 
-## Building FRR with Address Sanitizer
+## Building FRR with Address Sanitizer - 4.1 and Later
+
+Pass `--enable-address-sanitizer` to `./configure`. You are done.
+
+## Building FRR with Address Sanitizer - 4.0 and Prior
 This is tested with GCC on Ubuntu 16.04, but should work on most other distributions. Make sure to have a recent GCC version to get the latest features for Address Sanitizer
 
 1. `./bootstrap.sh`
