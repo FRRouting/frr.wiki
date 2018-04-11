@@ -16,4 +16,4 @@ https://github.com/FRRouting/frr/wiki/Frr-3.0-%E2%86%92-4.0
 * IS-IS: Implement Three-Way Handshake as per [RFC5303](https://tools.ietf.org/html/rfc5303)
 * BGPD: Implement VPN-VRF route leaking per [RFC4364](https://tools.ietf.org/html/rfc4364). Please see the `BGP VRFs` section in the BGP section of the online manual.
 * BGPD : Implement VRF with NETNS backend
-* PBR: Add a new Policy Based Routing Daemon.  Allow users to create and specify policy maps for controlling routing.
+* PBRD: Add a new Policy Based Routing Daemon.  Allow users to create and specify policy maps for controlling routing.
