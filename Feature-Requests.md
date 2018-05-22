@@ -19,3 +19,4 @@
 * OSPFv3: Supporting Authentication Trailer (RFC7166) (#1906)
 * IS-IS: Support L1/L2 redistribution (RFC1195 Sec 3.2) (#1965)
 * BGP: Add the ability to use hostnames for bgp neighbors (#2135)
+* BGP: Optimal Route Reflector Support (#2236)
