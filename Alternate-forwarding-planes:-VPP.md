@@ -124,7 +124,7 @@ $ sudo dpkg -i frr*.deb
 
 In this test we're going to use the GNS3 network simulator to set up the following topology:
 
-![GNS3 topology](https://s1.postimg.org/x7i4124bz/gns3-topo.png)
+![GNS3 topology](https://s1.postimg.cc/x7i4124bz/gns3-topo.png)
 
 In this topology, R1 and R3 are standard Cisco IOS-XE virtual routers. Any other virtual router can be used as long as it supports OSPFv2 (e.g. Juniper vMX). R2 is our VPP VM with FRR installed.
 
@@ -134,7 +134,7 @@ The goal is to set up OSPF in the network and then use the _iperf_ traffic gener
 
 Open GNS3 and add a VirtualBox template for the VPP VM we created earlier. In the Network tab, specify that this VM should have 5 network adapters by default as shown in the image below:
 
-![](https://s11.postimg.org/4lhic8qtf/gns3.png)
+![](https://s11.postimg.cc/4lhic8qtf/gns3.png)
 
 In the GNS3 topology, use VPP's `g3` interface to connect to R1 and VPP's `g4` interface to connect to R2.
 
