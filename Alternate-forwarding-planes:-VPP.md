@@ -20,6 +20,8 @@ More information about VPP and FRRouting can be found in [2] and [3].
 
 This tutorial explains how to integrate the two projects together. In other words, how to build a router using FRR for the control plane and VPP for the data-plane. For this to work, we're going to use VPP's router plugin [4], which acts as a glue between VPP and any Linux-based routing stack. This plugin implements logic to punt control packets to the Linux network stack so routing daemons can work. Also, it implements a netlink-based mechanism that continually synchronizes the Linux's kernel routing table into VPP's FIB (the fast-path).
 
+Unfortunately the VPP's router plugin is not being actively maintained and is not part of the official VPP repository, being maintained separately in the VPP Sandbox (VPPsb) [5]. Its latest versions are broken since a few changes were made in the VPP API, so we're going to use older versions of VPP/VPPsb where things are known to work.  (However, patches for VPP 17.01 & 17.04 are detailed in [8].)
+
 <a name="setup"/>
 
 # 2. Setup
@@ -52,16 +54,23 @@ $ vagrant ssh
 
 From now on all commands should be typed in the VM.
 
-3 - Clone the VPPsb repository:
+3 - Clone the VPPsb repository and checkout to commit `dfae7`:
 ```
 $ cd ~
 $ git clone https://gerrit.fd.io/r/vppsb
+$ cd vppsb
+$ git checkout dfae7
 ```
 
-4 - Build and install VPP with the netlink and router plugins:
+4 - Change the current directory to /vpp and checkout to commit `21bc8`:
 ```
-$ sudo apt-get install -y python-cffi python-pycparser
 $ cd /vpp
+$ git reset --hard HEAD
+$ git checkout 21bc8
+```
+
+5 - Build and install VPP:
+```
 $ ln -sf /home/vagrant/vppsb/netlink
 $ ln -sf /home/vagrant/vppsb/router
 $ ln -sf ../../netlink/netlink.mk build-data/packages/
@@ -75,12 +84,11 @@ $ sudo ln -sf \
         /usr/lib/vpp_plugins/router.so
 ```
 
-5 - Edit the default configuration file (`/etc/vpp/startup.conf`) as follows:
+6 - Edit the default configuration file (`/etc/vpp/startup.conf`) as follows:
 ```
 unix {
   nodaemon
   log /tmp/vpp.log
-  cli-listen /run/vpp/cli.sock
   full-coredump
 }
 
@@ -95,9 +103,9 @@ api-segment {
 
 ***
 
-To test if the installation went ok, restart VPP with the following command:
+To test if the installation went ok, start VPP with the following command:
 ```
-$ sudo service vpp restart
+$ sudo vpp -c /etc/vpp/startup.conf
 ```
 
 In another shell, type the following:
@@ -110,12 +118,68 @@ If both commands are executed without any errors, it means that VPP and the rout
 
 ## 2.2. FRRouting
 
-The following commands will install all FRR dependencies and then FRR itself using a standalone deb package:
+1 - Download FRR from the official repository and switch to the `stable/3.0` branch:
 ```
-$ sudo apt-get install iproute2 libc-ares2
-$ cd ~
-$ wget https://github.com/FRRouting/frr/releases/download/frr-3.0.3/frr_3.0.3-1_ubuntu16.04.1_amd64.deb
-$ sudo dpkg -i frr*.deb
+$ cd ~/
+$ git clone https://github.com/freerangerouting/frr.git
+$ cd frr/
+$ git checkout -b stable/3.0 origin/stable/3.0
+```
+
+Inside the FRR directory we can find detailed build instructions in `doc/Building_FRR_on_Ubuntu1604.md`. Below you can find slightly simplified build instructions.
+
+2 - Install the required dependencies:
+```
+$ apt-get install git autoconf automake libtool make gawk libreadline-dev \
+          texinfo dejagnu pkg-config libpam0g-dev libjson-c-dev bison flex \
+          python-pytest libc-ares-dev python3-dev libsystemd-dev
+```
+
+3 - Build and install FRR:
+```
+$ ./bootstrap.sh
+$ ./configure \
+        --prefix=/usr \
+        --localstatedir=/var/run/frr \
+        --sbindir=/usr/sbin \
+        --sysconfdir=/etc/frr \
+        --enable-multipath=64 \
+        --enable-user=frr \
+        --enable-group=frr \
+        --enable-vty-group=frrvty \
+        --enable-configfile-mask=0640 \
+        --enable-logfile-mask=0640 \
+        --enable-systemd=yes
+$ make
+$ sudo make install
+```
+
+4 - Add FRR user and group:
+```
+$ sudo groupadd -g 92 frr
+$ sudo groupadd -r -g 85 frrvty
+$ sudo adduser --system --ingroup frr --home /var/run/frr/ \
+        --gecos "FRR suite" --shell /sbin/nologin frr
+$ sudo usermod -a -G frrvty frr
+```
+
+5 - Create empty FRR configuration files and the necessary directories:
+```
+$ sudo install -m 755 -o frr -g frr -d /var/log/frr
+$ sudo install -m 775 -o frr -g frrvty -d /etc/frr
+$ sudo install -m 640 -o frr -g frr /dev/null /etc/frr/zebra.conf
+$ sudo install -m 640 -o frr -g frr /dev/null /etc/frr/bgpd.conf
+$ sudo install -m 640 -o frr -g frr /dev/null /etc/frr/ospfd.conf
+$ sudo install -m 640 -o frr -g frr /dev/null /etc/frr/ospf6d.conf
+$ sudo install -m 640 -o frr -g frr /dev/null /etc/frr/isisd.conf
+$ sudo install -m 640 -o frr -g frr /dev/null /etc/frr/ripd.conf
+$ sudo install -m 640 -o frr -g frr /dev/null /etc/frr/ripngd.conf
+$ sudo install -m 640 -o frr -g frr /dev/null /etc/frr/pimd.conf
+$ sudo install -m 640 -o frr -g frr /dev/null /etc/frr/ldpd.conf
+$ sudo install -m 640 -o frr -g frr /dev/null /etc/frr/nhrpd.conf    
+$ sudo install -m 640 -o frr -g frrvty /dev/null /etc/frr/vtysh.conf
+$ sudo mkdir /var/run/frr
+$ sudo chown -R frr:frr /var/run/frr/
 ```
 
 <a name="testing"/>
@@ -394,3 +458,4 @@ In this topology we used OSPF but we could have used other routing protocols lik
 * [5] https://wiki.fd.io/view/VPP_Sandbox
 * [6] https://wiki.fd.io/view/VPP/How_To_Use_The_API_Trace_Tools
 * [7] https://wiki.fd.io/view/VPP/Tutorial_Routing_and_Switching
+* [8] https://lists.fd.io/pipermail/vpp-dev/2017-July/005828.html
