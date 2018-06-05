@@ -20,3 +20,4 @@
 * IS-IS: Support L1/L2 redistribution (RFC1195 Sec 3.2) (#1965)
 * BGP: Add the ability to use hostnames for bgp neighbors (#2135)
 * BGP: Optimal Route Reflector Support (#2236)
+* BGP: Add division / subtraction to route-map localpref (#2318)
