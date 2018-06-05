@@ -21,3 +21,4 @@
 * BGP: Add the ability to use hostnames for bgp neighbors (#2135)
 * BGP: Optimal Route Reflector Support (#2236)
 * BGP: Add division / subtraction to route-map localpref (#2318)
+* BGP: conditional advertisement (#2336)
