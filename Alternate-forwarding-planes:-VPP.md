@@ -37,7 +37,7 @@ Before proceeding, make sure that the host operating system has the following so
 
 ## 2.1. VPP
 
-1 - Clone the VPP repository and create the Vagrant guest machine (this can take some time):
+1 - Clone the VPP repository(the latest vpp version 18.04 can work fine with vppsb) and create the Vagrant guest machine (this can take some time):
 ```
 $ git clone https://gerrit.fd.io/r/vpp
 $ cd vpp/build-root/vagrant/
