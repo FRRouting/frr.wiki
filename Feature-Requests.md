@@ -9,7 +9,6 @@
 * VPLS on OpenVSwitch (#519)
 * BFD support (possibly from PTMd) (#484)
 * Zebra control of everything (#1068)
-* BGP flowspec (#1203)
 * Full support for BGP MPLS VPNs(#1199)
   * Both for static labels and LDP learned labels
 * Add RFC 6106 support for IPv6 RA code (RDNSS support) (#1321)
