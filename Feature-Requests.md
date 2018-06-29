@@ -1,24 +1,25 @@
 * MPLS for FreeBSD
-* Router ACL's ISSUE(#279)
-* OSPFv3 Address Families(#303)
-* Show [ipv4|ipv6] interface brief command implemented (#325)
-* LISP Support (#364)
+* [#279](https://github.com/FRRouting/frr/issues/279) - Router ACL's
+* [#303](https://github.com/FRRouting/frr/issues/303) - OSPFv3 Address Families
+* [#325](https://github.com/FRRouting/frr/issues/325) - `show [ipv4|ipv6] interface brief` command
+* [#364](https://github.com/FRRouting/frr/issues/364) - LISP Support
 * Exponential Backoff for IS-IS LSP generation and SPF run
 * Exponential Backoff for OSPF LSA generation and SPF run
-* RSVP-TE support (#504)
-* VPLS on OpenVSwitch (#519)
-* BFD support (possibly from PTMd) (#484)
-* Zebra control of everything (#1068)
-* Full support for BGP MPLS VPNs(#1199)
+* [#504](https://github.com/FRRouting/frr/issues/504) RSVP-TE support - [#504]
+* [#519](https://github.com/FRRouting/frr/issues/519) - VPLS on OpenVSwitch
+* [#484](https://github.com/FRRouting/frr/issues/484) - BFD support (possibly from PTMd)
+* [#1068](https://github.com/FRRouting/frr/issues/1068) - Zebra control of everything
+* [#1199](https://github.com/FRRouting/frr/issues/1199) - Full support for BGP MPLS VPNs
   * Both for static labels and LDP learned labels
-* Add RFC 6106 support for IPv6 RA code (RDNSS support) (#1321)
-* Add BGP Monitoring Protocol (#1435)
-* OSPF Summary command addition (#1395)
-* BGP-SEC (#1637)
-* OSPFv3: Supporting Authentication Trailer (RFC7166) (#1906)
-* IS-IS: Support L1/L2 redistribution (RFC1195 Sec 3.2) (#1965)
-* BGP: Add the ability to use hostnames for bgp neighbors (#2135)
-* BGP: Optimal Route Reflector Support (#2236)
-* BGP: Add division / subtraction to route-map localpref (#2318)
-* BGP: conditional advertisement (#2336)
-* BGP: SNMP v6 peer support (2350)
+* [#1321](https://github.com/FRRouting/frr/issues/1321) - Add RFC 6106 support for IPv6 RA code (RDNSS support)
+* [#1435](https://github.com/FRRouting/frr/issues/1435) - Add BGP Monitoring Protocol
+* [#1395](https://github.com/FRRouting/frr/issues/1395) - OSPF Summary command addition
+* [#1637](https://github.com/FRRouting/frr/issues/1637) - BGP-SEC
+* [#1906](https://github.com/FRRouting/frr/issues/1906) - OSPFv3: Supporting Authentication Trailer (RFC7166)
+* [#1965](https://github.com/FRRouting/frr/issues/1965) - IS-IS: Support L1/L2 redistribution (RFC1195 Sec 3.2)
+* [#2135](https://github.com/FRRouting/frr/issues/2135) - BGP: Add the ability to use hostnames for bgp neighbors
+* [#2236](https://github.com/FRRouting/frr/issues/2236) - BGP: Optimal Route Reflector Support
+* [#2318](https://github.com/FRRouting/frr/issues/2318) - BGP: Add division / subtraction to route-map localpref
+* [#2336](https://github.com/FRRouting/frr/issues/2336) - BGP: conditional advertisement
+* [#2350](https://github.com/FRRouting/frr/issues/2350) - BGP: SNMP v6 peer support
+* [#2585](https://github.com/FRRouting/frr/issues/2585) - gRPC support for Zebra
