@@ -23,3 +23,4 @@
 * [#2336](https://github.com/FRRouting/frr/issues/2336) - BGP: conditional advertisement
 * [#2350](https://github.com/FRRouting/frr/issues/2350) - BGP: SNMP v6 peer support
 * [#2585](https://github.com/FRRouting/frr/issues/2585) - gRPC support for Zebra
+* [#2597](https://github.com/FRRouting/frr/issues/2597) - Add weight to ECMP paths.
