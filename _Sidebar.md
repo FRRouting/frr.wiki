@@ -5,7 +5,7 @@
 - [[Alternate forwarding planes: VPP]]
 - [[Distro and Packaging README FAQ]]
 - [[Quagga 1.1 → FRR 2.0]]
-- [[FRR 2.0 → 3.0]]
+- [[FRR 2.0 → FRR 3.0 Changelog]]
 - [[FRR 3.0 → 4.0]]
 - [[FRR 4.0 → 5.0]]
 - [[Major Changes]]
