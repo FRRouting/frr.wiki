@@ -3,7 +3,6 @@
 - [[Feature Requests]]
 - [[Perf Recording]]
 - [[Alternate forwarding planes: VPP]]
-- [[Where Do I create a Pull Request against?]]
 - [[Distro and Packaging README FAQ]]
 - [[Quagga 1.1 → FRR 2.0]]
 - [[FRR 2.0 → FRR 3.0 Changelog]]
