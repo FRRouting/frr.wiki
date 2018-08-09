@@ -7,6 +7,7 @@
 |PBR | Yes(B) | - | - | - | - |
 |BGP FlowSpec | CP | CP | CP | CP | CP |
 
-(A) = Earlier versions have limited support and may work to some degree.
-(B) = Depends on `ip rules` which is pretty much available on any recent linux kernel.
-CP = Control Plane only, We can take data received and pass it on, there is no DataPlane installation at this point.
+
+H6 (A) = Earlier versions have limited support and may work to some degree.
+H6 (B) = Depends on `ip rules` which is pretty much available on any recent linux kernel.
+H6 CP = Control Plane only, We can take data received and pass it on, there is no DataPlane installation at this point.
