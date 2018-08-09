@@ -5,3 +5,4 @@
 |PIM | 4.18 | SSM | SSM | SSM | SSM |
 |MPLS | 4.5 |  - | - | - | - |
 |PBR | Supported | - | - | - | - |
+|BGP FlowSpec | No Kernel Install | No Kernel Install | No Kernel Install | No Kernel Install | No Kernel Install |
