@@ -7,7 +7,6 @@
 * [ ] Exponential Backoff for OSPF LSA generation and SPF run
 * [ ] [#504](https://github.com/FRRouting/frr/issues/504) RSVP-TE support - [#504]
 * [ ] [#519](https://github.com/FRRouting/frr/issues/519) - VPLS on OpenVSwitch
-* [ ] [#484](https://github.com/FRRouting/frr/issues/484) - BFD support (possibly from PTMd)
 * [ ] [#1068](https://github.com/FRRouting/frr/issues/1068) - Zebra control of everything
 * [ ] [#1199](https://github.com/FRRouting/frr/issues/1199) - Full support for BGP MPLS VPNs
       * Both for static labels and LDP learned labels
