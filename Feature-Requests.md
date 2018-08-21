@@ -30,3 +30,4 @@
 * [ ]  - OSPF v3 VRF fun
 * [ ] [#2693](https://github.com/FRRouting/frr/issues/2693) - Allow OSPF MTU override
 * [ ] [#2750](https://github.com/FRRouting/frr/issues/2750) - Redistribute IGP labels to/from BGP-LU 
+* [ ] [#2864](https://github.com/FRRouting/frr/issues/2864) - Support Enhanced Route RefreshCapabilityinbgp 
