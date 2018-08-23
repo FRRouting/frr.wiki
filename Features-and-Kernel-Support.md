@@ -9,7 +9,7 @@
 |OSPF-SR | :heavy_check_mark: 4.12(C) | :large_orange_diamond: CP | :large_orange_diamond: CP | :large_orange_diamond: CP | :large_orange_diamond: CP |
 |PBR  | :heavy_check_mark: (B) | :x: | :x: | :x: | :x: |
 |BGP FlowSpec | :large_orange_diamond: CP | :large_orange_diamond: CP | :large_orange_diamond: CP | :large_orange_diamond: CP | :large_orange_diamond: CP |
-
+|PW | :large_orange_diamond: CP | :large_orange_diamond: CP | :large_orange_diamond: CP | :large_orange_diamond: CP | :large_orange_diamond: CP |
 
 ##### (A) = Earlier versions have limited support and may work to some degree.
 ##### (B) = Depends on `ip rules` which is pretty much available on any recent linux kernel.
