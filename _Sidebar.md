@@ -1,4 +1,5 @@
 - [[Home]]
+- [[Features and Kernel Support]]
 - Developer Tips
    - [[FRR with Address Sanitizer]]
    - [[Feature Requests]]
