@@ -6,7 +6,7 @@
    - [[Perf Recording]]
    - [[Distro and Packaging README FAQ]]
    - [[Reindenting]]
-- Changelogs
+- [[Changelogs]]
   - [[Major Changes]]
   - [[FRRouting 3.0 Release Notes]]
   - [[Quagga 1.1 → FRR 2.0]]
