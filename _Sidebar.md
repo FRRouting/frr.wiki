@@ -7,6 +7,5 @@
    - [[Distro and Packaging README FAQ]]
    - [[Reindenting]]
 - [[Changelogs]]
-  - [[FRRouting 3.0 Release Notes]]
 - [[Release Notes]]
 - [[Alternate forwarding planes: VPP]]
