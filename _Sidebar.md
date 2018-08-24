@@ -7,5 +7,4 @@
    - [[Distro and Packaging README FAQ]]
    - [[Reindenting]]
 - [[Changelogs]]
-- [[Release Notes]]
 - [[Alternate forwarding planes: VPP]]
