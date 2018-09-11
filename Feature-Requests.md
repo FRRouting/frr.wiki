@@ -32,3 +32,4 @@
 * [ ] [#2750](https://github.com/FRRouting/frr/issues/2750) - Redistribute IGP labels to/from BGP-LU 
 * [ ] [#2864](https://github.com/FRRouting/frr/issues/2864) - Support Enhanced Route RefreshCapabilityinbgp
 * [ ] [#2887](https://github.com/FRRouting/frr/issues/2887) - PIM BSR
+* [ ] [#2998](https://github.com/FRRouting/frr/issues/2998) - MPLS Transport Profile
