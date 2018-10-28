@@ -1,4 +1,4 @@
-# Table of Contents  
+# Table of Contents
 * [1. Introduction](#introduction)
 * [2. Setup](#setup)
   * [2.1. VPP](#setup-vpp)
@@ -279,7 +279,7 @@ router ospf 1
 In the VPP VM, open `vtysh` and check if OSPF converged in the network:
 
 ```
-# show ip ospf neighbor 
+# show ip ospf neighbor
 
 Neighbor ID     Pri State           Dead Time Address         Interface            RXmtL RqstL DBsmL
 172.16.0.1        1 Full/DR           36.212s 10.0.10.1       vpp0:10.0.10.2           0     0     0
@@ -291,23 +291,23 @@ The two OSPF adjacencies indicate that VPP is punting the OSPF packets to the ta
 Using the `ip route` command we can see that zebra installed the OSPF routes in the Linux kernel:
 ```
 # ip route
-default via 10.0.2.2 dev enp0s3 
-172.16.0.1 via 10.0.10.1 dev vpp0  proto 188  metric 20 
-172.16.0.3 via 10.0.20.3 dev vpp1  proto 188  metric 20 
-10.0.2.0/24 dev enp0s3  proto kernel  scope link  src 10.0.2.15 
-10.0.10.0/24 dev vpp0  proto kernel  scope link  src 10.0.10.2 
-10.0.20.0/24 dev vpp1  proto kernel  scope link  src 10.0.20.2 
-172.28.128.0/24 dev enp0s8  proto kernel  scope link  src 172.28.128.7 
-172.28.128.0/24 dev enp0s9  proto kernel  scope link  src 172.28.128.8 
-192.168.10.0/24 via 10.0.10.1 dev vpp0  proto 188  metric 20 
+default via 10.0.2.2 dev enp0s3
+172.16.0.1 via 10.0.10.1 dev vpp0  proto 188  metric 20
+172.16.0.3 via 10.0.20.3 dev vpp1  proto 188  metric 20
+10.0.2.0/24 dev enp0s3  proto kernel  scope link  src 10.0.2.15
+10.0.10.0/24 dev vpp0  proto kernel  scope link  src 10.0.10.2
+10.0.20.0/24 dev vpp1  proto kernel  scope link  src 10.0.20.2
+172.28.128.0/24 dev enp0s8  proto kernel  scope link  src 172.28.128.7
+172.28.128.0/24 dev enp0s9  proto kernel  scope link  src 172.28.128.8
+192.168.10.0/24 via 10.0.10.1 dev vpp0  proto 188  metric 20
 192.168.20.0/24 via 10.0.20.3 dev vpp1  proto 188  metric 20
 ```
 
 As it was mentioned before, the VPP router plugin also takes care of synchronizing the Linux routing table into VPP's FIB. We can confirm this using the `vppctl show ip fib` command:
 ```
 # vppctl show ip fib
-Table 0, fib_index 0, flow hash: src dst sport dport proto 
-     Destination         Packets          Bytes         Adjacency   
+Table 0, fib_index 0, flow hash: src dst sport dport proto
+     Destination         Packets          Bytes         Adjacency
 192.168.10.0/24                    0               0 weight 1, index 16, multipath
                                                      GigabitEthernet0/a/0
                                                      IP4: 08:00:27:d5:0e:67 -> ca:03:47:f1:00:00 shared 3
