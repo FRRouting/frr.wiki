@@ -181,7 +181,7 @@ Now configure the VPP data-plane interfaces:
 # vppctl set interface state loop0 up
 # vppctl set interface state GigabitEthernet0/a/0 up
 # vppctl set interface state GigabitEthernet0/10/0 up
-# vppctl set interface ip address loop0 2.2.2.2/32
+# vppctl set interface ip address loop0 172.16.0.2/32
 # vppctl set interface ip address GigabitEthernet0/a/0 10.0.10.2/24
 # vppctl set interface ip address GigabitEthernet0/10/0 10.0.20.2/24
 ```
@@ -204,7 +204,7 @@ loop0 -> vpp2
 
 # ip addr add 10.0.10.2/24 dev vpp0
 # ip addr add 10.0.20.2/24 dev vpp1
-# ip addr add 2.2.2.2/32 dev vpp2
+# ip addr add 172.16.0.2/32 dev vpp2
 # ip link set dev vpp0 up
 # ip link set dev vpp1 up
 # ip link set dev vpp2 up
@@ -226,7 +226,7 @@ password zebra
 log stdout
 !
 router ospf
- network 2.2.2.2/32 area 0
+ network 172.16.0.2/32 area 0
  network 10.0.10.2/24 area 0
  network 10.0.20.2/24 area 0
 !
@@ -243,7 +243,7 @@ Start zebra and ospfd:
 R1 configuration:
 ```
 interface Loopback1
- ip address 1.1.1.1 255.255.255.255
+ ip address 172.16.0.1 255.255.255.255
  ip ospf 1 area 0
 !
 interface GigabitEthernet1
@@ -260,7 +260,7 @@ router ospf 1
 R3 configuration:
 ```
 interface Loopback1
- ip address 3.3.3.3 255.255.255.255
+ ip address 172.16.0.3 255.255.255.255
  ip ospf 1 area 0
 !
 interface GigabitEthernet1
@@ -282,8 +282,8 @@ In the VPP VM, open `vtysh` and check if OSPF converged in the network:
 # show ip ospf neighbor 
 
 Neighbor ID     Pri State           Dead Time Address         Interface            RXmtL RqstL DBsmL
-1.1.1.1           1 Full/DR           36.212s 10.0.10.1       vpp0:10.0.10.2           0     0     0
-3.3.3.3           1 Full/Backup       34.631s 10.0.20.3       vpp1:10.0.20.2           0     0     0
+172.16.0.1        1 Full/DR           36.212s 10.0.10.1       vpp0:10.0.10.2           0     0     0
+172.16.0.3        1 Full/Backup       34.631s 10.0.20.3       vpp1:10.0.20.2           0     0     0
 ```
 
 The two OSPF adjacencies indicate that VPP is punting the OSPF packets to the tap interfaces as expected (this can be confirmed by looking at the Interface column).
@@ -292,8 +292,8 @@ Using the `ip route` command we can see that zebra installed the OSPF routes in 
 ```
 # ip route
 default via 10.0.2.2 dev enp0s3 
-1.1.1.1 via 10.0.10.1 dev vpp0  proto 188  metric 20 
-3.3.3.3 via 10.0.20.3 dev vpp1  proto 188  metric 20 
+172.16.0.1 via 10.0.10.1 dev vpp0  proto 188  metric 20 
+172.16.0.3 via 10.0.20.3 dev vpp1  proto 188  metric 20 
 10.0.2.0/24 dev enp0s3  proto kernel  scope link  src 10.0.2.15 
 10.0.10.0/24 dev vpp0  proto kernel  scope link  src 10.0.10.2 
 10.0.20.0/24 dev vpp1  proto kernel  scope link  src 10.0.20.2 
@@ -316,12 +316,12 @@ Table 0, fib_index 0, flow hash: src dst sport dport proto
                                                      IP4: 08:00:27:bd:6c:4b -> ca:02:3f:4d:00:1d shared 3
 224.0.0.0/24                     113            8632 weight 1, index 8
                                                       unknown 14
-1.1.1.1/32                         0               0 weight 1, index 16, multipath
+172.16.0.1/32                      0               0 weight 1, index 16, multipath
                                                      GigabitEthernet0/a/0
                                                      IP4: 08:00:27:d5:0e:67 -> ca:03:47:f1:00:00 shared 3
-2.2.2.2/32                         0               0 weight 1, index 13
-                                                      2.2.2.2/32
-3.3.3.3/32                         0               0 weight 1, index 18, multipath
+172.16.0.2/32                      0               0 weight 1, index 13
+                                                      172.16.0.2/32
+172.16.0.3/32                      0               0 weight 1, index 18, multipath
                                                      GigabitEthernet0/10/0
                                                      IP4: 08:00:27:bd:6c:4b -> ca:02:3f:4d:00:1d shared 3
 10.0.10.0/24                       0               0 weight 2, index 10, multipath
