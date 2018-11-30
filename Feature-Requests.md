@@ -34,3 +34,4 @@
 * [ ] [#2887](https://github.com/FRRouting/frr/issues/2887) - PIM BSR
 * [ ] [#2998](https://github.com/FRRouting/frr/issues/2998) - MPLS Transport Profile
 * [ ] [#3328](https://github.com/FRRouting/frr/issues/3328) - rfc 8214 support for evpn
+* [ ] [#3369](https://github.com/FRRouting/frr/issues/3369) - BFD for static routes
