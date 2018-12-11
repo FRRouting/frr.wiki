@@ -14,6 +14,7 @@
 * [ ] [#1435](https://github.com/FRRouting/frr/issues/1435) - Add BGP Monitoring Protocol
 * [ ] [#1395](https://github.com/FRRouting/frr/issues/1395) - OSPF Summary command addition
 * [ ] Framework for Loop-Free Convergence - Using the Ordered Forwarding Information Base approach (RFC 6976)
+* [ ] MLD for PIM
 * [ ] [#1637](https://github.com/FRRouting/frr/issues/1637) - BGP-SEC
 * [ ] [#1906](https://github.com/FRRouting/frr/issues/1906) - OSPFv3: Supporting Authentication Trailer (RFC7166)
 * [ ] [#1965](https://github.com/FRRouting/frr/issues/1965) - IS-IS: Support L1/L2 redistribution (RFC1195 Sec 3.2)
