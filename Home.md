@@ -13,7 +13,7 @@
 
 Test reports are in PDF format.
 
-Public Slack is at https://frrouting.slack.com if you need an invite please email the dev alias!
+Public Slack is at https://frrouting.slack.com if you need an invite please email the [dev alias](mailto:dev@lists.frrouting.org)!
 
 Email alias lists are at https://lists.frrouting.org/listinfo
 
