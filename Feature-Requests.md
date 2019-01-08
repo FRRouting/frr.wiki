@@ -37,3 +37,4 @@
 * [ ] [#3328](https://github.com/FRRouting/frr/issues/3328) - rfc 8214 support for evpn
 * [ ] [#3369](https://github.com/FRRouting/frr/issues/3369) - BFD for static routes
 * [ ] [#3354](https://github.com/FRRouting/frr/issues/3354) - MPLS over GRE
+* [ ] [#3520](https://github.com/FRRouting/frr/issues/3520) - LS and BGP RFC 7752
