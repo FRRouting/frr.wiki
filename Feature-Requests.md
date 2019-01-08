@@ -38,3 +38,5 @@
 * [ ] [#3369](https://github.com/FRRouting/frr/issues/3369) - BFD for static routes
 * [ ] [#3354](https://github.com/FRRouting/frr/issues/3354) - MPLS over GRE
 * [ ] [#3520](https://github.com/FRRouting/frr/issues/3520) - LS and BGP RFC 7752
+* [ ] [#3520](https://github.com/FRRouting/frr/issues/3520) - LS and BGP RFC 7752
+* [ ] [#3571](https://github.com/FRRouting/frr/issues/3571) - long-lived BGP graceful restart ( LLGR)
