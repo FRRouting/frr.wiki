@@ -62,6 +62,7 @@ $ git clone https://gerrit.fd.io/r/vppsb
 ```
 $ sudo apt-get install -y python-cffi python-pycparser
 $ cd /vpp
+$ git checkout v18.10
 $ ln -sf /home/vagrant/vppsb/netlink
 $ ln -sf /home/vagrant/vppsb/router
 $ ln -sf ../../netlink/netlink.mk build-data/packages/
