@@ -40,3 +40,4 @@
 * [ ] [#3520](https://github.com/FRRouting/frr/issues/3520) - LS and BGP RFC 7752
 * [ ] [#3520](https://github.com/FRRouting/frr/issues/3520) - LS and BGP RFC 7752
 * [ ] [#3571](https://github.com/FRRouting/frr/issues/3571) - long-lived BGP graceful restart ( LLGR)
+* [ ] [#3651](https://github.com/FRRouting/frr/issues/3651) - rip route summarisation for ripv2
