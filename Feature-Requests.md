@@ -28,13 +28,13 @@
 * [ ] [#2621](https://github.com/FRRouting/frr/issues/2621) - Multi-Chassis Link Aggregation (MLAG) Support
 * [ ] [#2639](https://github.com/FRRouting/frr/issues/2639) - ISIS Segment Routing
 * [ ] [#2634](https://github.com/FRRouting/frr/issues/2634) - Packages for TinyCore Linux
-* [ ]  - OSPF v3 VRF fun
+* [ ] [#2661](https://github.com/FRRouting/frr/issues/2661) - OSPFv3 VRF support
 * [ ] [#2693](https://github.com/FRRouting/frr/issues/2693) - Allow OSPF MTU override
 * [ ] [#2750](https://github.com/FRRouting/frr/issues/2750) - Redistribute IGP labels to/from BGP-LU 
-* [ ] [#2864](https://github.com/FRRouting/frr/issues/2864) - Support Enhanced Route RefreshCapabilityinbgp
+* [ ] [#2864](https://github.com/FRRouting/frr/issues/2864) - Support Enhanced Route Refresh Capability in BGP
 * [ ] [#2887](https://github.com/FRRouting/frr/issues/2887) - PIM BSR
 * [ ] [#2998](https://github.com/FRRouting/frr/issues/2998) - MPLS Transport Profile
-* [ ] [#3328](https://github.com/FRRouting/frr/issues/3328) - rfc 8214 support for evpn
+* [ ] [#3328](https://github.com/FRRouting/frr/issues/3328) - RFC 8214 support for EVPN
 * [ ] [#3369](https://github.com/FRRouting/frr/issues/3369) - BFD for static routes
 * [ ] [#3354](https://github.com/FRRouting/frr/issues/3354) - MPLS over GRE
 * [ ] [#3520](https://github.com/FRRouting/frr/issues/3520) - LS and BGP RFC 7752
