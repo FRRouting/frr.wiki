@@ -41,3 +41,4 @@
 * [ ] [#3571](https://github.com/FRRouting/frr/issues/3571) - long-lived BGP graceful restart ( LLGR)
 * [ ] [#3651](https://github.com/FRRouting/frr/issues/3651) - rip route summarisation for ripv2
 * [ ] [#3574](https://github.com/FRRouting/frr/issues/3574) - https://tools.ietf.org/html/draft-ietf-idr-tunnel-encaps-10
+* [ ] [#3795](https://github.com/FRRouting/frr/issues/3795) - PIM-DM (Dense Mode) support
