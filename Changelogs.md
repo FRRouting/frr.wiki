@@ -14,5 +14,5 @@ https://github.com/FRRouting/frr/wiki/Frr-3.0-%E2%86%92-4.0
 ## FRR 4.0 → FRR 5.0
 https://github.com/FRRouting/frr/wiki/Frr-4.0-%E2%86%92-5.0
 
-## FRR 5.0 → current master
+## FRR 5.0 → FRR 6.0
 https://github.com/FRRouting/frr/wiki/Frr-5.0-%E2%86%92-TBD
