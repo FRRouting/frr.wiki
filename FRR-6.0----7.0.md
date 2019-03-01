@@ -1,7 +1,7 @@
 ## NetConf/Yang Integration for:
-    rip
-    ripng
-    isis
+   * rip
+   * ripng
+   * isis
 
 ## bgp
     EVPN Duplicate Address Detection, route server support and extended mobility support
