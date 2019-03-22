@@ -10,7 +10,6 @@
 * [ ] [#1068](https://github.com/FRRouting/frr/issues/1068) - Zebra control of everything
 * [ ] [#1199](https://github.com/FRRouting/frr/issues/1199) - Full support for BGP MPLS VPNs
       * Both for static labels and LDP learned labels
-* [ ] [#1321](https://github.com/FRRouting/frr/issues/1321) - Add RFC 6106 support for IPv6 RA code (RDNSS support)
 * [ ] [#1435](https://github.com/FRRouting/frr/issues/1435) - Add BGP Monitoring Protocol
 * [ ] [#1395](https://github.com/FRRouting/frr/issues/1395) - OSPF Summary command addition
 * [ ] Framework for Loop-Free Convergence - Using the Ordered Forwarding Information Base approach (RFC 6976)
