@@ -1,0 +1,9 @@
+If you're interesetd in working on our documentation and would like to help
+out, here are some ideas for areas of the docs that need improving (or
+writing!)
+
+- Complete documentation on our EVPN implementation, including a tutorial
+  through an example network
+- Improved docs for EIGRP, Babel, OpenFabric, and NHRP - we currently only have
+  docs on configuration commands, and no user-friendly explanations of the
+  protocols and their FRR implementations
