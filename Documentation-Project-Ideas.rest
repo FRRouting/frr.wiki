@@ -8,3 +8,5 @@ writing!)
   docs on configuration commands, and no user-friendly explanations of the
   protocols and their FRR implementations
 - Route-map documentation is both incomplete and wrong in sections.
+- How to configure and use SNMP traps
+- A tutorial on BGP route-map usage and semantics
