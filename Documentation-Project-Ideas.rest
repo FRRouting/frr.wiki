@@ -7,3 +7,4 @@ writing!)
 - Improved docs for EIGRP, Babel, OpenFabric, and NHRP - we currently only have
   docs on configuration commands, and no user-friendly explanations of the
   protocols and their FRR implementations
+- Route-map documentation is both incomplete and wrong in sections.
