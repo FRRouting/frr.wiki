@@ -1,5 +1,10 @@
 # Welcome to the FRRouting wiki!
 
+This wiki is used for miscellaneous bits of information that doesn't belong anywhere else.
+
+User docs: http://docs.frrouting.org/en/latest/
+Developer docs: http://docs.frrouting.org/projects/dev-guide/en/latest/
+
 ## RFC Compliance Test Results for latest code
 
 | Protocol  | IPv4          | IPv6          |
