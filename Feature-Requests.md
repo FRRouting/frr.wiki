@@ -43,3 +43,4 @@
 * [ ] [#3795](https://github.com/FRRouting/frr/issues/3795) - PIM-DM (Dense Mode) support
 * [ ] [#4661](https://github.com/FRRouting/frr/issues/4661) - VPNv6 over IPv4 ([RFC 4798](https://tools.ietf.org/html/rfc4798))
 * [ ] HSRP ([RFC 2281](https://tools.ietf.org/html/rfc2281))
+* [ ] GLBP
