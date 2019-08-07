@@ -44,3 +44,4 @@
 * [ ] [#4661](https://github.com/FRRouting/frr/issues/4661) - VPNv6 over IPv4 ([RFC 4798](https://tools.ietf.org/html/rfc4798))
 * [ ] [#4782](https://github.com/FRRouting/frr/issues/4782) - HSRP ([RFC 2281](https://tools.ietf.org/html/rfc2281))
 * [ ] GLBP
+* [ ] [#4796](https://github.com/FRRouting/frr/issues/4796) - [CARP](https://en.wikipedia.org/wiki/Common_Address_Redundancy_Protocol)
