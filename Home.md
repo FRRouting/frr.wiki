@@ -19,7 +19,7 @@ Developer docs: http://docs.frrouting.org/projects/dev-guide/en/latest/
 
 Test reports are in PDF format.
 
-Public Slack is at https://frrouting.slack.com if you need an invite please email the [dev alias](mailto:dev@lists.frrouting.org)!
+Public Slack is at https://frrouting.slack.com. Please [join](https://join.slack.com/t/frrouting/shared_invite/enQtNjM1MTkzMDQ0Mzg2LTAxZmQ5ODk0NTE1NjZmOWNkNmJkODc3YWZhOWE3NjQ1MzI2YWMzZmViNzVmYjBhYWNkNDYwMjVkOWMzMWZkYWM)!
 
 Email alias lists are at https://lists.frrouting.org/listinfo
 
