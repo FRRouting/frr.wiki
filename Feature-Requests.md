@@ -11,7 +11,6 @@
 * [ ] [#1199](https://github.com/FRRouting/frr/issues/1199) - Full support for BGP MPLS VPNs
       * Both for static labels and LDP learned labels
 * [ ] [#1409](https://github.com/FRRouting/frr/issues/1409) - Create VRF in the OS with the `vrf NAME` command
-* [ ] [#1435](https://github.com/FRRouting/frr/issues/1435) - Add BGP Monitoring Protocol
 * [ ] [#1395](https://github.com/FRRouting/frr/issues/1395) - OSPF Summary command addition
 * [ ] Framework for Loop-Free Convergence - Using the Ordered Forwarding Information Base approach ([RFC 6976](https://tools.ietf.org/html/rfc6976))
 * [ ] MLD for PIM
