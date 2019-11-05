@@ -44,3 +44,4 @@
 * [ ] [#4782](https://github.com/FRRouting/frr/issues/4782) - HSRP ([RFC 2281](https://tools.ietf.org/html/rfc2281))
 * [ ] GLBP
 * [ ] [#4796](https://github.com/FRRouting/frr/issues/4796) - [CARP](https://en.wikipedia.org/wiki/Common_Address_Redundancy_Protocol)
+* [ ] [#5271](https://github.com/FRRouting/frr/issues/5271) - Multicast VPN support for BGP
