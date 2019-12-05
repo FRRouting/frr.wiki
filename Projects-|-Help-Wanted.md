@@ -1,5 +1,7 @@
 FRR has lots of new features and changes going in all the time, and there's more work to do than time to do it. Here is a list of projects we would like to see done. These are categorized according to estimated difficulty. If you'd like to start contributing to FRR, see if any of these interest you.
 
+This table isn't for new features, use the feature requests page for that. This list should be composed primarily of code quality projects.
+
 | Summary | Description | Estimated Difficult (1-5) |
 |--------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------|
 | Use memory-safe APIs in BGP packet parsing |  Packet decoding paths in BGP use a mix of stream APIs and raw pointer math to access wire data. Often this involves performing pointer calculations using length fields retrieved from (untrusted) packet data. Bounds checking code has to be performed manually in pointer math in order to do this safely. It would be much better to use stream APIs consistently in this sensitive code path. | 4 |
