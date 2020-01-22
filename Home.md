@@ -26,3 +26,7 @@ Email alias lists are at https://lists.frrouting.org/listinfo
 Underlying DataPlane Implementations:
 
 https://github.com/FRRouting/frr/wiki/Features-and-Kernel-Support
+
+Ongoing SP/Telco-scoped (e.g. TE) developments:
+
+https://github.com/FRRouting/frr/wiki/Telco-SP-Startpoint
