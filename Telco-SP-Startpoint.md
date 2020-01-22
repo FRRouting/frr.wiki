@@ -2,7 +2,10 @@
 
 Pad from 2010-01-22 call: https://pads.ccc.de/frr-20200122
 
-Doodle to coordinate meeting time: _being created by David right now_
+Doodle to coordinate meeting time:
+* meeting frequency: https://doodle.com/poll/q6xiracva573axe2
+* meeting weekday: https://doodle.com/poll/nrdhys8xpkiwai7r
+* meeting time: https://doodle.com/poll/bcygvc2n93gxx4p9
 
 # Ongoing projects/work/interest
 
