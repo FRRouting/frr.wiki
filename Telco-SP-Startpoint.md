@@ -1,6 +1,7 @@
 # FRR Telco/SP projects start point wiki page
 
-Pad from 2010-01-22 call: https://pads.ccc.de/frr-20200122
+Pad from 2020-01-22 call: https://pads.ccc.de/frr-20200122
+Pad from 2020-02-05 call https://pads.ccc.de/SirC0aOh6x
 
 Doodle to coordinate meeting time:
 * meeting frequency: https://doodle.com/poll/q6xiracva573axe2
