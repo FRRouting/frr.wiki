@@ -27,6 +27,6 @@ Underlying DataPlane Implementations:
 
 https://github.com/FRRouting/frr/wiki/Features-and-Kernel-Support
 
-Ongoing SP/Telco-scoped (e.g. TE) developments:
+Telco/Service Provider developments:
 
-https://github.com/FRRouting/frr/wiki/Telco-SP-Startpoint
+https://github.com/FRRouting/frr/wiki/FRR-Telco-SP-projects
