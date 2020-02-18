@@ -45,3 +45,4 @@
 * [ ] GLBP
 * [ ] [#4796](https://github.com/FRRouting/frr/issues/4796) - [CARP](https://en.wikipedia.org/wiki/Common_Address_Redundancy_Protocol)
 * [ ] [#5271](https://github.com/FRRouting/frr/issues/5271) - Multicast VPN support for BGP
+* [ ] [#5818](https://github.com/FRRouting/frr/issues/5818) - RPKI list by AS
