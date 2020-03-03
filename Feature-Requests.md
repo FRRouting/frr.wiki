@@ -3,7 +3,6 @@
 * [ ] [#303](https://github.com/FRRouting/frr/issues/303) - OSPFv3 Address Families
 * [ ] [#325](https://github.com/FRRouting/frr/issues/325) - `show [ipv4|ipv6] interface brief` command
 * [ ] [#364](https://github.com/FRRouting/frr/issues/364) - LISP Support
-* [ ] Exponential Backoff for IS-IS LSP generation and SPF run
 * [ ] Exponential Backoff for OSPF LSA generation and SPF run
 * [ ] [#504](https://github.com/FRRouting/frr/issues/504) RSVP-TE support - [#504]
 * [ ] [#519](https://github.com/FRRouting/frr/issues/519) - VPLS on OpenVSwitch
