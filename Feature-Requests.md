@@ -18,11 +18,9 @@
 * [ ] [#1965](https://github.com/FRRouting/frr/issues/1965) - IS-IS: Support L1/L2 redistribution (RFC1195 Sec 3.2)
 * [ ] [#2135](https://github.com/FRRouting/frr/issues/2135) - BGP: Add the ability to use hostnames for bgp neighbors
 * [ ] [#2236](https://github.com/FRRouting/frr/issues/2236) - BGP: Optimal Route Reflector Support
-* [ ] [#2318](https://github.com/FRRouting/frr/issues/2318) - BGP: Add division / subtraction to route-map localpref
 * [ ] [#2336](https://github.com/FRRouting/frr/issues/2336) - BGP: conditional advertisement
 * [ ] [#2350](https://github.com/FRRouting/frr/issues/2350) - BGP: SNMP v6 peer support
 * [ ] [#2585](https://github.com/FRRouting/frr/issues/2585) - gRPC support for Zebra
-* [ ] [#2597](https://github.com/FRRouting/frr/issues/2597) - Add weight to ECMP paths.
 * [ ] [#2621](https://github.com/FRRouting/frr/issues/2621) - Multi-Chassis Link Aggregation (MLAG) Support
 * [ ] [#2639](https://github.com/FRRouting/frr/issues/2639) - ISIS Segment Routing
 * [ ] [#2634](https://github.com/FRRouting/frr/issues/2634) - Packages for TinyCore Linux
