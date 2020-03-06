@@ -1,4 +1,4 @@
-# Northbound Project
+``# Northbound Project
 This page aims to collect on-going project related to northbound. Goal to move all protocols to new nothbound architecture. 
 
 Meeting: weekly Friday from 11AM EST.
@@ -20,7 +20,8 @@ If there exist a leaf which is reference to another table then it must be always
 1.	Interface 
 2.	VRF
 
-module: frr-staticd
+
+`module: frr-staticd
   augment /frr-rt:routing/frr-rt:control-plane-protocols/frr-rt:control-plane-protocol:
     +--rw staticd
        +--rw prefix-list* [destination-prefix]
@@ -44,7 +45,8 @@ module: frr-staticd
              |     +--rw label?           rt-types:mpls-label
              |     +--rw ttl?             uint8
              |     +--rw traffic-class?   uint8
-             +--rw mtu?                uint32
+             +--rw mtu?                uint32`
+
 
 _NOTE: There are cases where leafref may not be used for example show above staticd having nexthop as non-leafref, as nexthop is always associated with route (each route getting copy of its own nexthop) and not an indirect reference. _
 
