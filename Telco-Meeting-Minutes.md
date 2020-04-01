@@ -12,7 +12,7 @@ Three main subjects were discuss during this call:
   * Label Manager for OSPF-SR will be added in the same PR as for ECMP support as a separate commit
   * IS-IS-SR enhancement is progressing (50% work done). PR will be release before next Telco meeting
 * Discussion about Traffic Engineering Database as base support for BGP-LS continue from last meeting. During the call, a 
-  new proposal for Zebra threading model was drawn and the resulting slide available here [Zebra Threading model for TE] (https://docs.google.com/presentation/d/1MpGGe1gJEmSL7vRKR8Up6zyBzQLn-eje0QZYIZ6ETLI/edit#slide=id.g819adba597_1_0). The 
+  new proposal for Zebra threading model was drawn and the resulting slide available here [Zebra Threading model for TE](https://docs.google.com/presentation/d/1MpGGe1gJEmSL7vRKR8Up6zyBzQLn-eje0QZYIZ6ETLI/edit#slide=id.g819adba597_1_0). The 
   main idea is add to Zebra a dedicated thread to convey Link State family routing information between producer daemons 
   (IS-IS, OSPF) and consumer daemons (BGP, RSVP-TE, PCE). The slide is available for modification and peoples are requested 
   to give their opinion and modify it if necessary. Remaining question concerns the re-synchronization (e.g. BGP restart):
