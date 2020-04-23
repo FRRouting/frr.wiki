@@ -27,9 +27,9 @@ https://github.com/FRRouting/frr/issues/5428
 
 ## Work Items
 
-|Work Item       |Status    |Tracking PR                                     |
-|----------------|----------|------------------------------------------------|
-| Static config  |Completed | ***https://github.com/FRRouting/frr/pull/5996 |
+|Work Item       |Status    |Tracking PR                                     |Comments                           |
+|----------------|----------|------------------------------------------------|-----------------------------------|
+| Static config  |Completed | https://github.com/FRRouting/frr/pull/5996     | Yang and backend code is completed|
 
 
 
