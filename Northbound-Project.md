@@ -27,11 +27,9 @@ https://github.com/FRRouting/frr/issues/5428
 
 ## Work Items
 
-|   |   |   |   |   |
-|---|---|---|---|---|
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
+|Work Item       |Status    |Tracking PR                                     |
+|----------------|----------|------------------------------------------------|
+| Static config  |Completed | *** https://github.com/FRRouting/frr/pull/5996 |
 
 
 
@@ -130,3 +128,5 @@ module: frr-ripd
 libyang mandates to add callback function for all xpath even if leaves are not used in yang model, so all common Yang model like nexthop, routing, interface and VRF will only provide minimum attributes as leaf in main model container. Common attributes/leaves which might be used by multiple other models would be grouped and allowed to augment to main container.  This would help other protocols to pick and choose what they want for example in nexthop yang model has config and state, staticd yang uses nexthop yang but does not make use of any state attributes whereas zebra model makes uses of both config and state attributes from nexthop yang model. 
 
 
+
+***
