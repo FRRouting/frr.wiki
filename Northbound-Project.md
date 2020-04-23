@@ -27,7 +27,6 @@ https://github.com/FRRouting/frr/issues/5428
 
 == Work Items
 
-> fgdfgdggf
 
 == Conclusions
 
@@ -37,32 +36,31 @@ If there exist a leaf which is reference to another table then it must be always
 1.	Interface 
 2.	VRF
 
-
-> module: frr-staticd
->   augment /frr-rt:routing/frr-rt:control-plane-protocols/frr-rt:control-plane-protocol:
->     +--rw staticd
->       +--rw prefix-list* [destination-prefix]
->           +--rw destination-prefix      inet:ip-address
->           +--rw distance?               frr-rt:administrative-distance
->           +--rw tag?                    uint32
->           +--rw frr-staticd-next-hop
->              +--rw nh-type             nexthop-type
->              +--rw gateway?            gateway-address
->              +--rw vrf?                string
->              +--rw interface?          frr-interface:interface-ref
->              +--rw bh-type?            blackhole-type
->              +--rw flags?              uint32
->              +--rw is-duplicate?       empty
->              +--rw is-recursive?       empty
->              +--rw is-onlink?          empty
->              +--rw is-active?          empty
->              +--rw mpls-label-stack
->              |  +--rw entry* [id]
->              |     +--rw id               uint8
->              |     +--rw label?           rt-types:mpls-label
->              |     +--rw ttl?             uint8
->              |     +--rw traffic-class?   uint8
->              +--rw mtu?                uint32
+module: frr-staticd
+   augment /frr-rt:routing/frr-rt:control-plane-protocols/frr-rt:control-plane-protocol:
+     +--rw staticd
+       +--rw prefix-list* [destination-prefix]
+           +--rw destination-prefix      inet:ip-address
+           +--rw distance?               frr-rt:administrative-distance
+           +--rw tag?                    uint32
+           +--rw frr-staticd-next-hop
+              +--rw nh-type             nexthop-type
+              +--rw gateway?            gateway-address
+              +--rw vrf?                string
+              +--rw interface?          frr-interface:interface-ref
+              +--rw bh-type?            blackhole-type
+              +--rw flags?              uint32
+              +--rw is-duplicate?       empty
+              +--rw is-recursive?       empty
+              +--rw is-onlink?          empty
+              +--rw is-active?          empty
+              +--rw mpls-label-stack
+              |  +--rw entry* [id]
+              |     +--rw id               uint8
+              |     +--rw label?           rt-types:mpls-label
+              |     +--rw ttl?             uint8
+              |     +--rw traffic-class?   uint8
+              +--rw mtu?                uint32
 
 
 _NOTE: There are cases where leafref may not be used for example show above staticd having nexthop as non-leafref, as nexthop is always associated with route (each route getting copy of its own nexthop) and not an indirect reference. _
