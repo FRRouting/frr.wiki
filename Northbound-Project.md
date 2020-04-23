@@ -28,6 +28,12 @@ https://github.com/FRRouting/frr/issues/5428
 == Work Items
 
 
+
+
+
+
+
+
 == Conclusions
 
 === Usage of leafref
@@ -36,6 +42,7 @@ If there exist a leaf which is reference to another table then it must be always
 1.	Interface 
 2.	VRF
 
+```
 module: frr-staticd
    augment /frr-rt:routing/frr-rt:control-plane-protocols/frr-rt:control-plane-protocol:
      +--rw staticd
@@ -62,6 +69,7 @@ module: frr-staticd
               |     +--rw traffic-class?   uint8
               +--rw mtu?                uint32
 
+```
 
 _NOTE: There are cases where leafref may not be used for example show above staticd having nexthop as non-leafref, as nexthop is always associated with route (each route getting copy of its own nexthop) and not an indirect reference. _
 
