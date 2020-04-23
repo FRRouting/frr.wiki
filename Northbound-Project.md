@@ -31,6 +31,9 @@ https://github.com/FRRouting/frr/issues/5428
 |----------------|----------|------------------------------------------------|-----------------------------------|
 | Static config  |Completed | https://github.com/FRRouting/frr/pull/5996     | Yang and backend code is completed|
 | PIM config     |Completed | https://github.com/FRRouting/frr/pull/6145     | Yang and backend code is completed|
+| RIB operational|Ongoing   | https://github.com/FRRouting/frr/pull/6250     | Yang completed and backend ongoing|
+
+
 
 
 
