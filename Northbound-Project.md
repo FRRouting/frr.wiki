@@ -25,13 +25,29 @@ https://github.com/opensourcerouting/frr/wiki/Architecture
 
 https://github.com/FRRouting/frr/issues/5428
 
-## Work Items
+## Work In Progress
 
 |Work Item       |Status    |Tracking PR                                     |Comments                           |
 |----------------|----------|------------------------------------------------|-----------------------------------|
 | Static config  |Completed | https://github.com/FRRouting/frr/pull/5996     | Yang and backend code is completed|
 | PIM config     |Completed | https://github.com/FRRouting/frr/pull/6145     | Yang and backend code is completed|
 | RIB operational|Ongoing   | https://github.com/FRRouting/frr/pull/6250     | Yang completed and backend ongoing|
+| BGP config     |Ongoing   | https://github.com/FRRouting/frr/pull/5702     | Yang completed and backend ongoing|
+| OSPF config    |Ongoing   | https://github.com/FRRouting/frr/pull/6055     | Yang ongoing                      |
+| Password encrypt|Ongoing  |  N/A                                           | ongoing                           |
+
+## Work Pending
+
+|Work Item         |Status              |
+|------------------|--------------------|
+| PIM operational  |No one looking at it|
+| BGP operational  |No one looking at it| 
+| OSPF operational |No one looking at it| 
+
+
+
+
+
 
 
 
