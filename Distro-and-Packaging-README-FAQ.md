@@ -60,7 +60,9 @@ Starting with FRR 3.0, several pieces have been broken out into loadable DSOs.  
 * SNMP support
 * FPM interface (with protobuf support)
 
-The intention here is to push the dependencies for Net-SNMP and Protobuf into their own packages, installable independently by the user.  Therefore, we'd recomend that you put these .so files into their own packages.  (In particular, the SNMP module also contains and isolates the OpenSSL-vs-GPL license foobar.)
+The intention here is to push the dependencies for Net-SNMP and Protobuf into their own packages, installable independently by the user.  Therefore, we'd recomend that you put these .so files into their own packages.
+
+The historic SNMP OpenSSL-vs-GPL license issue had been fixed by stripping OpenSSL from Net-SNMP's linked library list, it is also a non-issue now with OpenSSL's Apache 2.0 license since you can distribute FRR under GPL version 3.
 
 The options that control building these modules do not have any impact on the main package; you can build pieces separately in separate runs if you want to.
 
