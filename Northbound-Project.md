@@ -22,6 +22,8 @@ https://github.com/opensourcerouting/frr/wiki/Architecture
 
 24/04/2020 - https://anotepad.com/notes/jgjyn3ry
 
+08/05/2020 - https://anotepad.com/notes/c96tedy5
+
  
 ## Tracking Issue
 
