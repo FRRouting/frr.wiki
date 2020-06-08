@@ -17,6 +17,7 @@ Developer docs: http://docs.frrouting.org/projects/dev-guide/en/latest/
 | BGP 4-byte AS | [BGP IPv4 4-byte AS](RFC_Compliance_Results/BGP-AS4_extended_results.pdf "BGP IPv4 4-byte AS Test Results") | [BGP IPv6 4-byte AS](RFC_Compliance_Results/BGPPLUS-AS4_extended_results.pdf "BGP IPv6 4-byte AS Test Results") |
 | LDP       | [LDP IPv4](RFC_Compliance_Results/LDP_extended_results.pdf "LDP IPv4 Test Results") | |
 | PIM       | [PIM IPv4](RFC_Compliance_Results/PIM_extended_results.pdf "PIM IPv4 Test Results") | |
+| IGMPv2       | [PIM IPv4](RFC_Compliance_Results/IGMPv2_extended_results.pdf "IGMPv2 Test Results") | |
 
 
 Test reports are in PDF format.
