@@ -7,6 +7,7 @@
 1. Support for open config yang or IETF config.
    > There are two ways we can support open config yangs.
    > > Maintain two yang data models.
+
    > > Support conversion of OC yang to FRR native yang. (performance issues and complex)
 1. Feedback of any backend issues during apply stage needs to be passed to centralized management. 
 1. State and operational support.
