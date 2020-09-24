@@ -1,7 +1,7 @@
 1. Running DB and Candidate DB should be part of centralized management. 
 1. Functions like validation and rollback should be part of centralized management.
 1. Each process should be stateless w.r.t configuration. 
-1. > 1.>  An IPC landing at process should trigger proper callback function to apply configuration.
+   > An IPC landing at process should trigger proper callback function to apply configuration.
 1. Each process should have single IPC to centralized management. 
 1. Centralized management should have multiple plugins to rest of the interface (CLI, RESTCONF, NETCONF). 
 1. Support for open config yang or IETF config.
