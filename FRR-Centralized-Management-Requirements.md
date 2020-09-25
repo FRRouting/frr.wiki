@@ -10,6 +10,7 @@
 1. Centralized management should have multiple plugins to rest of the interface (CLI, RESTCONF, NETCONF, gNMI, etc). (+)
 1. Feedback of any backend issues during apply stage needs to be passed to centralized management. (+)
 1. Configuration and operational state (NMDA) support. (+)
+   > Get any datastore (Candidate DB).
 1. Support for notifications/push/telemetry.
 1. Replay of configuration after process restarts. (General handling of process restarts)
 1. Support for open config yang or IETF config. 
