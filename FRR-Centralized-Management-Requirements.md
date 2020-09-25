@@ -22,3 +22,4 @@
 1. Default DB and interfaces supported in CI and recommended configuration 
 
 + = support from additional person/contributor)
+1. AAA for all connection
