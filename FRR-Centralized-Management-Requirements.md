@@ -1,15 +1,23 @@
-1. Running DB and Candidate DB should be part of centralized management. 
+1. Make it possible to manage FRR as a whole instead of managing individual daemons
+1. Running DB and Candidate DB should be part of centralized management. (Centralized DB - data and processing)
 1. Functions like validation and rollback should be part of centralized management.
 1. Each process should be stateless w.r.t configuration. 
    > An IPC landing at process should trigger proper callback function to apply configuration.
 1. Each process should have single IPC to centralized management. 
-1. Centralized management should have multiple plugins to rest of the interface (CLI, RESTCONF, NETCONF). 
-1. Feedback of any backend issues during apply stage needs to be passed to centralized management. 
-1. State and operational support.
-1. Replay of configuration after process restarts.
-1. Support for open config yang or IETF config.
+1. Centralized management should have multiple plugins to rest of the interface (CLI, RESTCONF, NETCONF, gNMI, etc). (+)
+1. Feedback of any backend issues during apply stage needs to be passed to centralized management. (+)
+1. Configuration and operational state (NMDA) support. (+)
+1. Support for notifications/push/telemetry.
+1. Replay of configuration after process restarts. (General handling of process restarts)
+1. Support for open config yang or IETF config. 
    > There are two ways we can support open config yangs.
    > > Maintain two yang data models.
 
    > > Support conversion of OC yang to FRR native yang. (performance issues and complex)
 
+1. Allow for different YANG models for same information, 
+   e.g., Native (possibly different versions over time/releases), 
+         OC, IETF, customer-specific etc.
+1. Support for multiple daemons supporting a single NB transaction (e.g., maps)
+
++ = support from additional person/contributor)
