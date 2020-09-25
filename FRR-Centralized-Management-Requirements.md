@@ -4,7 +4,7 @@
    > Allow some part of validation to be done per process. (ex required)
    
    > Allow process candidate data be changed. (ex required)
-1. Each process should be stateless w.r.t configuration. 
+1. Each process should be stateless w.r.t configuration as much as possible. 
    > An IPC landing at process should trigger proper callback function to apply configuration.
 1. Each process should have single IPC to centralized management. 
 1. Centralized management should have multiple plugins to rest of the interface (CLI, RESTCONF, NETCONF, gNMI, etc). (+)
