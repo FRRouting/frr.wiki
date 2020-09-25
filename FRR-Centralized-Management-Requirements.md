@@ -13,12 +13,6 @@
    > Get any datastore (Candidate DB).
 1. Support for notifications/push/telemetry.
 1. Replay of configuration after process restarts. (General handling of process restarts)
-1. Support for open config yang or IETF config. 
-   > There are two ways we can support open config yangs.
-   > > Maintain two yang data models.
-
-   > > Support conversion of OC yang to FRR native yang. (performance issues and complex)
-
 1. Allow for different YANG models for same information, 
    e.g., Native (possibly different versions over time/releases), 
          OC, IETF, customer-specific etc.
