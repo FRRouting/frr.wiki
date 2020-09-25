@@ -1,7 +1,7 @@
 1. Make it possible to manage FRR as a whole instead of managing individual daemons
 1. Running DB and Candidate DB should be part of centralized management. (Centralized DB - data and processing)
 1. Functions like validation and rollback should be part of centralized management.
-   > Part of validation should also be done at process. 
+   > Allow some part of validation to be done per process.
 1. Each process should be stateless w.r.t configuration. 
    > An IPC landing at process should trigger proper callback function to apply configuration.
 1. Each process should have single IPC to centralized management. 
