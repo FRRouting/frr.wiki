@@ -19,9 +19,10 @@
 1. Support for multiple daemons supporting a single NB transaction (e.g., maps)
 1. Default DB and interfaces supported in CI and recommended configuration 
 
-+ = support from additional person/contributor)
-
 1. AAA for all connection
 1. Yang access control list (RFC 8519)/NACM support
 1. Multiple config/operation readers session via multiple interface.
 1. Multple config write session (Open for discussion?)
+
+
++ = support from additional person/contributor)
