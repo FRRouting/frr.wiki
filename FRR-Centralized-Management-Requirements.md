@@ -19,5 +19,6 @@
    e.g., Native (possibly different versions over time/releases), 
          OC, IETF, customer-specific etc.
 1. Support for multiple daemons supporting a single NB transaction (e.g., maps)
+1. Default DB and interfaces supported in CI and recommended configuration 
 
 + = support from additional person/contributor)
