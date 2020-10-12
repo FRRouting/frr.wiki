@@ -11,7 +11,7 @@
 1. Each process should have single set of IPC channels to centralized management. 
    > Preferably separate ones for configuration and operational state display.
 1. Centralized management should have multiple plugins to rest of the interface (CLI, RESTCONF, NETCONF, gNMI, etc). (+)
-   > While the central management daemon should allow only one of the plugin to configure (and thereby write to the Candidate and Rubbing DB), it should be able to handle operational data requests from multiple plugins parallely.
+   > While it is still being discussed wether the central management daemon should allow only one of the plugin to configure or not, it should be able to handle operational data requests from multiple interface plugins parallely.
 1. Feedback of any backend issues during apply stage needs to be passed to centralized management. (+)
    > Validation error from any process for any part of the configuration being committed should result in commit failure for the entire set of configuration being attempted to commit.
 1. Configuration and operational state (NMDA) support. (+)
