@@ -7,6 +7,9 @@ Meeting: weekly Friday from 11AM EST.
 
 https://github.com/opensourcerouting/frr/wiki/Architecture
 
+## FRR centralized server
+
+https://docs.google.com/presentation/d/1214l5e7fdWK7NjCl-PjXt2zVsot_z0LTUlwUQXE5It0/edit#slide=id.g65669c5d35_0_131
 
 ## Minutes
 
