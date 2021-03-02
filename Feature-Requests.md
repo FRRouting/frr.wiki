@@ -44,3 +44,4 @@
 * [ ] [#5271](https://github.com/FRRouting/frr/issues/5271) - Multicast VPN support for BGP
 * [ ] [#5818](https://github.com/FRRouting/frr/issues/5818) - RPKI list by AS
 * [ ] [#6486](https://github.com/FRRouting/frr/issues/6486) SNMP BGP4v2-MIB support
+* [ ] [#8141](https://github.com/FRRouting/frr/issues/8141) ripng prefix list routemaps
