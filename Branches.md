@@ -9,6 +9,7 @@ Anything pertaining to a particular branch or release train (even if it does not
 * release managers:
   * https://github.com/mwinter-osr
   * https://github.com/idryzhov
+* presumed EOL: `2022-07-21` (no warranties!)
 
 # master (8.1)
 
