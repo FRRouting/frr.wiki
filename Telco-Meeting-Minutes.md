@@ -2,6 +2,16 @@
 
 This page is dedicated for Telco meeting minutes using a more recent call first order to avoid scrolling on the page. Old meeting minutes will be archived if necessary to keep this page with a reasonable size.
 
+## 2021-12-09 call
+
+* Flex-Algo
+  * SR-MPLS
+    * video: https://www.youtube.com/watch?v=_isenrxVvLE
+    * branch: https://github.com/slankdev/frr/pull/15
+    * slide: https://docs.google.com/presentation/d/1fMnE6UQLsYwr_0KbBrxfidizyyJqAiDIbbSWEVxJpTk/edit
+  * SRv6
+    * branch: https://github.com/slankdev/frr/pull/12
+
 ## 2020-04-01 call
 
 Three main subjects were discuss during this call:
