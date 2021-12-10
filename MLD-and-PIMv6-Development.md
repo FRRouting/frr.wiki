@@ -8,7 +8,7 @@ This page aims to collect on-going project related to IPv6 Multicast development
 ### Tracking Issue:
 * https://github.com/FRRouting/frr/pull/10023
 
-### List of PRs raised:
+### List of (Data Structure changes) PRs raised:
 * https://github.com/FRRouting/frr/pull/10163
 * https://github.com/FRRouting/frr/pull/10164
 * https://github.com/FRRouting/frr/pull/10167
