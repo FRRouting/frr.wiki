@@ -2,6 +2,20 @@ This page aims to collect on-going project related to IPv6 Multicast development
 
 **Meeting:** Weekly Thursday from 9:30 PM IST.
 
+### Feature List:
+* https://anotepad.com/notes/ysi68pn3
+
+### Tracking Issue:
+* https://github.com/FRRouting/frr/pull/10023
+
+### List of PRs raised:
+* https://github.com/FRRouting/frr/pull/10163
+* https://github.com/FRRouting/frr/pull/10164
+* https://github.com/FRRouting/frr/pull/10167
+* https://github.com/FRRouting/frr/pull/10168
+* https://github.com/FRRouting/frr/pull/10179
+* https://github.com/FRRouting/frr/pull/10192
+
 ## MOM:
 **Nov 19, 2021:**
 * https://anotepad.com/notes/8k6mkrif
@@ -16,16 +30,3 @@ This page aims to collect on-going project related to IPv6 Multicast development
 **Dec 10, 2021:**
 * https://anotepad.com/notes/meksi9fc
 * VMware will be implementing MLDv1 and MLDv2 whereas DELL team will work on PIMv6.
-
-### Feature List:
-
-### Tracking Issue:
-* https://github.com/FRRouting/frr/pull/10023
-
-### List of PRs raised:
-* https://github.com/FRRouting/frr/pull/10163
-* https://github.com/FRRouting/frr/pull/10164
-* https://github.com/FRRouting/frr/pull/10167
-* https://github.com/FRRouting/frr/pull/10168
-* https://github.com/FRRouting/frr/pull/10179
-* https://github.com/FRRouting/frr/pull/10192
