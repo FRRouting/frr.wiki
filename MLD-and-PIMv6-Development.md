@@ -18,21 +18,9 @@ https://github.com/FRRouting/frr/files/7658464/IPv6.Multicast.Design.-.Community
 * We shared the Yang model design as well.
 
 **Dec 10, 2021:**
-* Had a discussion on the PRs raised by VMWare for the initial data structure changes
-* https://github.com/FRRouting/frr/pulls?q=is%3Aopen+is%3Apr+label%3Apimv6
-* Current plan is to get the above list of PRs merged so that VMware and Dell can work in parallel.
-* Winter created a new pimv6 label for the IPv6 multicast development.
-* VMware to raise the PR to start the PIMv6 daemon.
-* Zoom does not work for everyone, asked to change the zoom meeting to bluejeans
-* To be decided whether to create a separate branch or use the existing master branch for the development in the Tuesday’s meeting.
-* Vijay from VMWare to support testing for the whole feature(MLD and PIMv6).
-* Northbound discussion for the feature.
-* Discussion on clean-up of existing PIM issues. David Lamparter is currently working on it and there are a list of PRs raised by VMWare for few fixes.
-* To send a list of PRs raised by VMWare for the issues fixes which needs review. (AI on Mobashshera)
-* Post the details of CLIs and features to be supported in IPv6 Multicast on FRRouting WIKI page. (AI on Mobashshera, Rathna to update)
-* To create a temporary development slack channel for this development. (AI on Mobashshera)
-* We had an agreement with the people who attended the meeting that VMware will be working on the development of MLDv1 and MLDv2 whereas Dell will be working on pimv6.
-* Next week to discuss on the tentative plan and the list of CLIs and features to be supported.
+Agreed upon: VMware will be implementing MLDv1 and MLDv2 whereas DELL team will work on PIMv6.
+Details in the notepad.
+https://anotepad.com/notes/meksi9fc
 
 ### Tracking Issue:
 
