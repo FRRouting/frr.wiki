@@ -4,12 +4,7 @@ This page aims to collect on-going project related to IPv6 Multicast development
 
 ## MOM:
 **Nov 19, 2021:**
-* VMware presented the design approaches.
-* Discussed the 2 design approaches for MLD and PIMv6 development.
-* Design 1: Have one daemon, include pimv6 and pimv4 code in the single daemon. Both will run together.
-* Design 2: Have 2 separate daemons, 1 running pimv4 and another running pimv6. But both sharing the common code.
-* We agreed upon Design 2. (Members from VMware and Dell, Donald participated in this meeting)
-* Refer the PPT for details.
+https://anotepad.com/notes/8k6mkrif
 https://github.com/FRRouting/frr/files/7658464/IPv6.Multicast.Design.-.Community.pptx 
 
 **Dec 2, 2021:**
