@@ -3,7 +3,7 @@ This page aims to collect on-going project related to IPv6 Multicast development
 **Meeting:** Weekly Thursday from 9:30 PM IST.
 
 ### Feature List:
-* https://anotepad.com/notes/ysi68pn3
+* https://anotepad.com/notes/g3dc53tr
 
 ### Tracking Issue:
 * https://github.com/FRRouting/frr/pull/10023
