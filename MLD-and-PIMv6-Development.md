@@ -5,7 +5,7 @@ This page aims to collect on-going project related to IPv6 Multicast development
 ### Feature List:
 * https://anotepad.com/notes/3amwaite
 
-Issues and PRs are tracked on the github projects page: https://github.com/FRRouting/frr/projects
+Issues and PRs are tracked on the PIMv6 team projects: https://github.com/orgs/FRRouting/teams/pimv6/projects
 
 ## MOM:
 **Nov 19, 2021:**
