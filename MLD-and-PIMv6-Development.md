@@ -5,16 +5,7 @@ This page aims to collect on-going project related to IPv6 Multicast development
 ### Feature List:
 * https://anotepad.com/notes/g3dc53tr
 
-### Tracking Issue:
-* https://github.com/FRRouting/frr/pull/10023
-
-### List of (Data Structure changes) PRs raised:
-* https://github.com/FRRouting/frr/pull/10163
-* https://github.com/FRRouting/frr/pull/10164
-* https://github.com/FRRouting/frr/pull/10167
-* https://github.com/FRRouting/frr/pull/10168
-* https://github.com/FRRouting/frr/pull/10179
-* https://github.com/FRRouting/frr/pull/10192
+Issues and PRs are tracked on the github projects page: https://github.com/FRRouting/frr/projects
 
 ## MOM:
 **Nov 19, 2021:**
