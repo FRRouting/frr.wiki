@@ -23,7 +23,8 @@ Issues and PRs are tracked on the PIMv6 team projects: https://github.com/orgs/F
 
 **Dec 10, 2021:**
 * https://anotepad.com/notes/meksi9fc
-* VMware will be implementing MLDv1 and MLDv2 whereas DELL team will work on PIMv6.
+* VMware team members to work on the initial pim6d daemon and data structure changes and to implement MLDv1 and MLDv2
+* Whereas DELL team will work on PIMv6 development.
 
 **Dec 16, 2021:**
 * Discussed on feature List and CLIs.
