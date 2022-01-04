@@ -24,3 +24,13 @@ Issues and PRs are tracked on the PIMv6 team projects: https://github.com/orgs/F
 **Dec 10, 2021:**
 * https://anotepad.com/notes/meksi9fc
 * VMware will be implementing MLDv1 and MLDv2 whereas DELL team will work on PIMv6.
+
+**Dec 16, 2021:**
+* Discussed on feature List and CLIs.
+* Decided to use local GitHub for some part of the development and then use FRR master branch for the remaining development.
+* UT will be done by the developers.
+* Vijay from VMware to support for topotest and end-to-end functionality testing.
+* Compilation issues once address family changes are merged. Intimate Dell team to start working along to fix it.
+
+**Dec 22, 2021:**
+* Very few people joined the meeting, updated the status of the project.
