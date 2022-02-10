@@ -2,6 +2,10 @@
 
 This page is dedicated for Telco meeting minutes using a more recent call first order to avoid scrolling on the page. Old meeting minutes will be archived if necessary to keep this page with a reasonable size.
 
+## 2022-02-10 call
+
+* Flex-Algo https://docs.google.com/presentation/d/1fMnE6UQLsYwr_0KbBrxfidizyyJqAiDIbbSWEVxJpTk/edit#slide=id.g113a9b1e421_0_5
+
 ## 2021-12-09 call
 
 * Flex-Algo
