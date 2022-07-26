@@ -29,7 +29,7 @@ Email alias lists are at https://lists.frrouting.org/listinfo
 
 Underlying DataPlane Implementations:
 
-https://github.com/FRRouting/frr/wiki/Features-and-Kernel-Support
+http://docs.frrouting.org/en/latest/overview.html#supported-protocols-vs-platform
 
 Telco/Service Provider developments:
 
