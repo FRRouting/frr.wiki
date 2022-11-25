@@ -17,7 +17,6 @@
 * [ ] [#1906](https://github.com/FRRouting/frr/issues/1906) - OSPFv3: Supporting Authentication Trailer ([RFC 7166](https://tools.ietf.org/html/rfc7166))
 * [ ] [#1965](https://github.com/FRRouting/frr/issues/1965) - IS-IS: Support L1/L2 redistribution (RFC1195 Sec 3.2)
 * [ ] [#2135](https://github.com/FRRouting/frr/issues/2135) - BGP: Add the ability to use hostnames for bgp neighbors
-* [ ] [#2350](https://github.com/FRRouting/frr/issues/2350) - BGP: SNMP v6 peer support
 * [ ] [#2585](https://github.com/FRRouting/frr/issues/2585) - gRPC support for Zebra
 * [ ] [#2621](https://github.com/FRRouting/frr/issues/2621) - Multi-Chassis Link Aggregation (MLAG) Support
 * [ ] [#2639](https://github.com/FRRouting/frr/issues/2639) - ISIS Segment Routing
