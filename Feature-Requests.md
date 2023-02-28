@@ -33,9 +33,12 @@
 * [ ] [#3574](https://github.com/FRRouting/frr/issues/3574) - https://tools.ietf.org/html/draft-ietf-idr-tunnel-encaps-10
 * [ ] [#3795](https://github.com/FRRouting/frr/issues/3795) - PIM-DM (Dense Mode) support
 * [ ] [#4661](https://github.com/FRRouting/frr/issues/4661) - VPNv6 over IPv4 ([RFC 4798](https://tools.ietf.org/html/rfc4798))
-* [ ] [#4782](https://github.com/FRRouting/frr/issues/4782) - HSRP ([RFC 2281](https://tools.ietf.org/html/rfc2281))
-* [ ] GLBP
-* [ ] [#4796](https://github.com/FRRouting/frr/issues/4796) - [CARP](https://en.wikipedia.org/wiki/Common_Address_Redundancy_Protocol)
+* Redundant Gateway Protocol
+  * [ ] [#4782](https://github.com/FRRouting/frr/issues/4782) - HSRP ([RFC 2281](https://tools.ietf.org/html/rfc2281)) _(see also [VRRP][VRRP])_
+  * [ ] GLBP _(see also [VRRP][VRRP])_
+  * [ ] [#4796](https://github.com/FRRouting/frr/issues/4796) - [CARP](https://en.wikipedia.org/wiki/Common_Address_Redundancy_Protocol) _(see also [VRRP][VRRP])_
 * [ ] [#5271](https://github.com/FRRouting/frr/issues/5271) - Multicast VPN support for BGP
 * [ ] [#8141](https://github.com/FRRouting/frr/issues/8141) - ripng prefix list and access list routemaps (code is in [#9200](https://github.com/FRRouting/frr/pull/9200) but missing docs and topotests)
 * [ ] [#8294](https://github.com/FRRouting/frr/issues/8294) - OSPFv3 Point-to-Multipoint
+
+[VRRP]: http://docs.frrouting.org/en/latest/vrrp.html
