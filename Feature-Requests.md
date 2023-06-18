@@ -14,7 +14,6 @@
 * [ ] Framework for Loop-Free Convergence - Using the Ordered Forwarding Information Base approach ([RFC 6976](https://tools.ietf.org/html/rfc6976))
 * [ ] MLD for PIM
 * [ ] [#1637](https://github.com/FRRouting/frr/issues/1637) - BGP-SEC
-* [ ] [#1906](https://github.com/FRRouting/frr/issues/1906) - OSPFv3: Supporting Authentication Trailer ([RFC 7166](https://tools.ietf.org/html/rfc7166))
 * [ ] [#1965](https://github.com/FRRouting/frr/issues/1965) - IS-IS: Support L1/L2 redistribution (RFC1195 Sec 3.2)
 * [ ] [#2135](https://github.com/FRRouting/frr/issues/2135) - BGP: Add the ability to use hostnames for bgp neighbors
 * [ ] [#2585](https://github.com/FRRouting/frr/issues/2585) - gRPC support for Zebra
@@ -30,7 +29,7 @@
 * [ ] [#3354](https://github.com/FRRouting/frr/issues/3354) - MPLS over GRE
 * [ ] [#3520](https://github.com/FRRouting/frr/issues/3520) - LS and BGP [RFC 7752](https://tools.ietf.org/html/rfc7752)
 * [ ] [#3651](https://github.com/FRRouting/frr/issues/3651) - rip route summarisation for ripv2
-* [ ] [#3574](https://github.com/FRRouting/frr/issues/3574) - https://tools.ietf.org/html/draft-ietf-idr-tunnel-encaps-10
+* [ ] [#3574](https://github.com/FRRouting/frr/issues/3574) - [RFC 9012](https://tools.ietf.org/html/rfc9012)
 * [ ] [#3795](https://github.com/FRRouting/frr/issues/3795) - PIM-DM (Dense Mode) support
 * [ ] [#4661](https://github.com/FRRouting/frr/issues/4661) - VPNv6 over IPv4 ([RFC 4798](https://tools.ietf.org/html/rfc4798))
 * Redundant Gateway Protocol
@@ -40,6 +39,7 @@
 * [ ] [#5271](https://github.com/FRRouting/frr/issues/5271) - Multicast VPN support for BGP
 * [ ] [#8141](https://github.com/FRRouting/frr/issues/8141) - ripng prefix list and access list routemaps (code is in [#9200](https://github.com/FRRouting/frr/pull/9200) but missing docs and topotests)
 * [ ] [#8294](https://github.com/FRRouting/frr/issues/8294) - OSPFv3 Point-to-Multipoint
+* [ ] [#10795](https://github.com/FRRouting/frr/issues/1906) - OSPFv2 HMAC-SHA Cryptographic Authentication ([RFC 5709](https://tools.ietf.org/html/rfc5709))
 * [ ] [#13751](https://github.com/FRRouting/frr/issues/13751) - RPKI: ASPA support
 
 [VRRP]: http://docs.frrouting.org/en/latest/vrrp.html
