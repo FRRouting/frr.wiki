@@ -37,7 +37,7 @@
   * [ ] GLBP _(see also [VRRP][VRRP])_
   * [ ] [#4796](https://github.com/FRRouting/frr/issues/4796) - [CARP](https://en.wikipedia.org/wiki/Common_Address_Redundancy_Protocol) _(see also [VRRP][VRRP])_
 * [ ] [#5271](https://github.com/FRRouting/frr/issues/5271) - Multicast VPN support for BGP
-* [ ] [#8141](https://github.com/FRRouting/frr/issues/8141) - ripng prefix list and access list routemaps (code is in [#9200](https://github.com/FRRouting/frr/pull/9200) but missing docs and topotests)
+(https://github.com/FRRouting/frr/pull/9200) but missing docs and topotests)
 * [ ] [#8294](https://github.com/FRRouting/frr/issues/8294) - OSPFv3 Point-to-Multipoint
 * [ ] [#10795](https://github.com/FRRouting/frr/issues/1906) - OSPFv2 HMAC-SHA Cryptographic Authentication ([RFC 5709](https://tools.ietf.org/html/rfc5709))
 * [ ] [#13751](https://github.com/FRRouting/frr/issues/13751) - RPKI: ASPA support
