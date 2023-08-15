@@ -18,9 +18,9 @@
 * [ ] [#2135](https://github.com/FRRouting/frr/issues/2135) - BGP: Add the ability to use hostnames for bgp neighbors
 * [ ] [#2585](https://github.com/FRRouting/frr/issues/2585) - gRPC support for Zebra
 * [ ] [#2621](https://github.com/FRRouting/frr/issues/2621) - Multi-Chassis Link Aggregation (MLAG) Support
-* [ ] [#2639](https://github.com/FRRouting/frr/issues/2639) - ISIS Segment Routing
+* [x] [#2639](https://github.com/FRRouting/frr/issues/2639) - ISIS Segment Routing
 * [ ] [#2634](https://github.com/FRRouting/frr/issues/2634) - Packages for TinyCore Linux
-* [ ] [#2661](https://github.com/FRRouting/frr/issues/2661) - OSPFv3 VRF support
+* [x] [#2661](https://github.com/FRRouting/frr/issues/2661) - OSPFv3 VRF support
 * [ ] [#2693](https://github.com/FRRouting/frr/issues/2693) - Allow OSPF MTU override
 * [ ] [#2750](https://github.com/FRRouting/frr/issues/2750) - Redistribute IGP labels to/from BGP-LU 
 * [ ] [#2998](https://github.com/FRRouting/frr/issues/2998) - MPLS Transport Profile
