@@ -19,7 +19,7 @@ Developer docs: http://docs.frrouting.org/projects/dev-guide/en/latest/
 | PIM       | [PIM IPv4](RFC_Compliance_Results/PIM_extended_results.pdf "PIM IPv4 Test Results") | |
 | IGMPv2       | [IGMPv2](RFC_Compliance_Results/IGMPv2_extended_results.pdf "IGMPv2 Test Results") | |
 | IGMPv3       | [IGMPv3](RFC_Compliance_Results/IGMPv3_extended_results.pdf "IGMPv3 Test Results") | |
-| MLDv1        | [MLDv1_extended_results.pdf](https://github.com/FRRouting/frr/files/12428049/MLDv1_extended_results.pdf) | |
+| MLDv1        | [MLDv1](https://frrouting.org/test-results/MLDv1_extended_results.pdf) | |
 
 
 Test reports are in PDF format.
