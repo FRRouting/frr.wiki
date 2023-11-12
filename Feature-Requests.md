@@ -42,5 +42,6 @@
 * [ ] [#10795](https://github.com/FRRouting/frr/issues/1906) - OSPFv2 HMAC-SHA Cryptographic Authentication ([RFC 5709](https://tools.ietf.org/html/rfc5709))
 * [ ] [#13751](https://github.com/FRRouting/frr/issues/13751) - RPKI: ASPA support
 * [ ] [#13928](https://github.com/FRRouting/frr/issues/13928) - BGP Dual-AS support
+* [ ] [#14769](https://github.com/FRRouting/frr/issues/14769) - Vtysh alias
 
 [VRRP]: http://docs.frrouting.org/en/latest/vrrp.html
