@@ -16,7 +16,7 @@ Developer docs: http://docs.frrouting.org/projects/dev-guide/en/latest/
 | BGP       | [BGP IPv4](RFC_Compliance_Results/BGP4_extended_results.pdf "BGP IPv4 Test Results") | [BGP IPv6](RFC_Compliance_Results/BGPPLUS_extended_results.pdf "BGP IPv6 Test Results") |
 | BGP 4-byte AS | [BGP IPv4 4-byte AS](RFC_Compliance_Results/BGP-AS4_extended_results.pdf "BGP IPv4 4-byte AS Test Results") | [BGP IPv6 4-byte AS](RFC_Compliance_Results/BGPPLUS-AS4_extended_results.pdf "BGP IPv6 4-byte AS Test Results") |
 | LDP       | [LDP IPv4](RFC_Compliance_Results/LDP_extended_results.pdf "LDP IPv4 Test Results") | |
-| PIM       | [PIM IPv4](RFC_Compliance_Results/PIM_extended_results.pdf "PIM IPv4 Test Results") | [PIMv6](RFC_Compliance_Results/RFC_Compliance_Results/PIM_extended_results.pdf "PIM IPv6 Test Results") |
+| PIM       | [PIM IPv4](RFC_Compliance_Results/PIM_extended_results.pdf "PIM IPv4 Test Results") | [PIMv6](RFC_Compliance_Results/PIM-SMV6_extended_results.pdf "PIM IPv6 Test Results") |
 | IGMPv2       | [IGMPv2](RFC_Compliance_Results/IGMPv2_extended_results.pdf "IGMPv2 Test Results") | |
 | IGMPv3       | [IGMPv3](RFC_Compliance_Results/IGMPv3_extended_results.pdf "IGMPv3 Test Results") | |
 | MLDv1        | [MLDv1](RFC_Compliance_Results/IGMPv3_extended_results.pdf "MLD Test Results") | |
