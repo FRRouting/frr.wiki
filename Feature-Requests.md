@@ -44,6 +44,6 @@
 * [ ] [#13928](https://github.com/FRRouting/frr/issues/13928) - BGP Dual-AS support
 * [ ] [#14769](https://github.com/FRRouting/frr/issues/14769) - Vtysh alias
 * [ ] [#15420](https://github.com/FRRouting/frr/issues/15420) - IPv6 anycast interface address support
-* [ ] [15464](https://github.com/FRRouting/frr/issues/15464) - IP address "secondary" flag
+* [ ] [#15464](https://github.com/FRRouting/frr/issues/15464) - IP address "secondary" flag
 
 [VRRP]: http://docs.frrouting.org/en/latest/vrrp.html
