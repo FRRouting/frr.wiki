@@ -45,5 +45,6 @@
 * [ ] [#14769](https://github.com/FRRouting/frr/issues/14769) - Vtysh alias
 * [ ] [#15420](https://github.com/FRRouting/frr/issues/15420) - IPv6 anycast interface address support
 * [ ] [#15464](https://github.com/FRRouting/frr/issues/15464) - IP address "secondary" flag
+* [ ] [#16636](https://github.com/FRRouting/frr/issues/16636) - Make FIB and ISIS Link-State (LSP) readable through netconf
 
 [VRRP]: http://docs.frrouting.org/en/latest/vrrp.html
