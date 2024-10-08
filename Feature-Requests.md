@@ -35,12 +35,13 @@
   * [ ] GLBP _(see also [VRRP][VRRP])_
   * [ ] [#4796](https://github.com/FRRouting/frr/issues/4796) - [CARP](https://en.wikipedia.org/wiki/Common_Address_Redundancy_Protocol) _(see also [VRRP][VRRP])_
 * [ ] [#5271](https://github.com/FRRouting/frr/issues/5271) - Multicast VPN support for BGP
-(https://github.com/FRRouting/frr/pull/9200) but missing docs and topotests)
+* [ ] [#9200](https://github.com/FRRouting/frr/pull/9200) - RIPng match by IPv6 prefix-list/access-list
 * [ ] [#10795](https://github.com/FRRouting/frr/issues/1906) - OSPFv2 HMAC-SHA Cryptographic Authentication ([RFC 5709](https://tools.ietf.org/html/rfc5709))
 * [ ] [#13751](https://github.com/FRRouting/frr/issues/13751) - RPKI: ASPA support
 * [ ] [#14769](https://github.com/FRRouting/frr/issues/14769) - Vtysh alias
 * [ ] [#15420](https://github.com/FRRouting/frr/issues/15420) - IPv6 anycast interface address support
 * [ ] [#15464](https://github.com/FRRouting/frr/issues/15464) - IP address "secondary" flag
 * [ ] [#16636](https://github.com/FRRouting/frr/issues/16636) - Make FIB and ISIS Link-State (LSP) readable through netconf
+* [ ] [#17031](https://github.com/FRRouting/frr/issues/17031) - BGP send MED as IGP metric
 
 [VRRP]: http://docs.frrouting.org/en/latest/vrrp.html
