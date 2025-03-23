@@ -23,7 +23,6 @@
 * [ ] [#2750](https://github.com/FRRouting/frr/issues/2750) - Redistribute IGP labels to/from BGP-LU 
 * [ ] [#2998](https://github.com/FRRouting/frr/issues/2998) - MPLS Transport Profile
 * [ ] [#3328](https://github.com/FRRouting/frr/issues/3328) - [RFC 8214](https://tools.ietf.org/html/rfc8214) support for EVPN (see also: [EVPN-FXC](https://tools.ietf.org/html/draft-ietf-bess-evpn-vpws-fxc-00))
-* [ ] [#3369](https://github.com/FRRouting/frr/issues/3369) - BFD for static routes
 * [ ] [#3354](https://github.com/FRRouting/frr/issues/3354) - MPLS over GRE
 * [ ] [#3520](https://github.com/FRRouting/frr/issues/3520) - LS and BGP [RFC 7752](https://tools.ietf.org/html/rfc7752)
 * [ ] [#3651](https://github.com/FRRouting/frr/issues/3651) - rip route summarisation for ripv2
