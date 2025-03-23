@@ -42,6 +42,5 @@
 * [ ] [#15420](https://github.com/FRRouting/frr/issues/15420) - IPv6 anycast interface address support
 * [ ] [#15464](https://github.com/FRRouting/frr/issues/15464) - IP address "secondary" flag
 * [ ] [#16636](https://github.com/FRRouting/frr/issues/16636) - Make FIB and ISIS Link-State (LSP) readable through netconf
-* [ ] [#17031](https://github.com/FRRouting/frr/issues/17031) - BGP send MED as IGP metric / https://github.com/FRRouting/frr/pull/17038
 
 [VRRP]: http://docs.frrouting.org/en/latest/vrrp.html
